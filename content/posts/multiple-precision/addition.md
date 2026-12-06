@@ -56,6 +56,6 @@ It is clear that each resulting digits of $w$ satisfies $0 \leq w_i \leq b-1$ fo
 
 Assume that $0 \leq k_i \leq 1$ for some $i=0, \ldots, n-1$. Since $u_i+v_i+k_i \leq b-1+b-1+1 = 2b-1$ we see that $k_{i+1} = \lfloor (u_i + v_i + k_i)/b \rfloor \leq 1$. So if we have $0 \leq k_0 \leq 1$ as initial value for the algorithm we have, by induction, that $0 \leq k_i \leq 1$ for all $i=0, \ldots, n$.
 
-This shows how (not surprisingly) $k_0$ can be seen as an “initial carry” and how each $k_{i+1}$ is $0$ or $1$, depending on whether a carry was produced from the $i$th digit addition.
+This shows how (not surprisingly) $k_0$ can be seen as an "initial carry" and how each $k_{i+1}$ is $0$ or $1$, depending on whether a carry was produced from the $i$th digit addition.
 
 Next, [multiple-precision number subtraction](/posts/multiple-precision/subtraction/).

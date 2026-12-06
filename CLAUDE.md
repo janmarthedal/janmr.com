@@ -55,6 +55,11 @@ posts — both filenames are excluded from the build by `IGNORE_PATTERNS` in
 
 ## Markdown Conventions
 
+Markdown-it's typographer is on: write straight quotes (`"…"` for quoting and
+scare quotes, `'` for apostrophes) and they render curly, outside code and
+math. It also turns `--` into an en dash and `...` into an ellipsis. Use
+Unicode characters rather than HTML entities; keep `&nbsp;` and `&emsp;`.
+
 Leaf directives (generic directives syntax, one line each) are handled by
 `src/markdown-directives.ts`:
 

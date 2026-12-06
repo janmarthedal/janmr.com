@@ -72,7 +72,7 @@ We now move on to different facts about impartial games. Some of them are intere
 
 **Theorem 1.** $G + G \in \mathcal{S}_P$ for any game $G$.
 
-*Proof*. We use structural induction (we consider a topologically sorted graph of a game from the terminal game and backwards). For $G = \{\}$ the statement is trivially true. Now assume that $G = \{ G_1, G_2, \ldots, G_n \}$ where $G_k + G_k \in \mathcal{S}_P$ for $k = 1, 2, \ldots, n$. If, in the position $G + G$, the player to move chooses the position $G_j + G$, the other player can make the same move in the “other part”, leading to $G_j + G_j$, which was assumed to lie in $\mathcal{S}_P$. This shows that $G_j + G \in \mathcal{S}_N$ and since $j$ was chosen arbitrarily $G + G \in \mathcal{S}_P$.&emsp;◼
+*Proof*. We use structural induction (we consider a topologically sorted graph of a game from the terminal game and backwards). For $G = \{\}$ the statement is trivially true. Now assume that $G = \{ G_1, G_2, \ldots, G_n \}$ where $G_k + G_k \in \mathcal{S}_P$ for $k = 1, 2, \ldots, n$. If, in the position $G + G$, the player to move chooses the position $G_j + G$, the other player can make the same move in the "other part", leading to $G_j + G_j$, which was assumed to lie in $\mathcal{S}_P$. This shows that $G_j + G \in \mathcal{S}_N$ and since $j$ was chosen arbitrarily $G + G \in \mathcal{S}_P$.&emsp;◼
 
 Next is the very important concept of *equivalence* between games.
 
@@ -92,7 +92,7 @@ The following important theorem shows that any game in $\mathcal{S}_P$ is equiva
 
 Next we show $G + X \in \mathcal{S}_P \Rightarrow X \in \mathcal{S}_P$ which is equivalent to $X \in \mathcal{S}_N \Rightarrow G + X \in \mathcal{S}_N$. So let $X \in \mathcal{S}_N$ and consider the position $G + X$. We can now make a move to $G + X'$ where $X' \in X$ and $X' \in \mathcal{S}_P$. From Theorem 3 follows that $G + X' \in \mathcal{S}_P$ and thus $G + X \in \mathcal{S}_N$.&emsp;◼
 
-The next theorem shows that we can add and “subtract” on both sides of a $\sim$.
+The next theorem shows that we can add and "subtract" on both sides of a $\sim$.
 
 **Theorem 5.** $G \sim H \Leftrightarrow F + G \sim F + H$ for all games $F, G, H$.
 
@@ -135,7 +135,7 @@ $$
 E(G) = \text{mex}(\{ E(G') \mid G' \in G \}),
 $$
 
-where $\text{mex}(S) = \min\{k \mid k \geq 0 \text{ and } k \not\in S \}$ is the “minimal excludant” of $S$.
+where $\text{mex}(S) = \min\{k \mid k \geq 0 \text{ and } k \not\in S \}$ is the "minimal excludant" of $S$.
 
 ### Winning Nim
 
@@ -217,7 +217,7 @@ In other words, if a game has $p_1 \oplus p_2 \oplus \cdots \oplus p_n \neq 0$ t
 
 ### Finishing Remarks
 
-According to [](/refs/taocp4a/), by [Donald E. Knuth](https://cs.stanford.edu/~knuth/), the binary operator XOR, $\oplus$, was known long before operators such as binary *AND* and binary *OR*, because it is so intimately tied to the Nim game. For the same reason, the XOR operator has often been called the “nim sum”.
+According to [](/refs/taocp4a/), by [Donald E. Knuth](https://cs.stanford.edu/~knuth/), the binary operator XOR, $\oplus$, was known long before operators such as binary *AND* and binary *OR*, because it is so intimately tied to the Nim game. For the same reason, the XOR operator has often been called the "nim sum".
 
 Note how the definition of the $\star n$-games resembles one of the standard ways to construct the [natural numbers](https://en.wikipedia.org/wiki/Natural_number). Other than its obvious relation to the Nim-game, this is perhaps one of the reasons that $\star n$-games are sometimes called *nimbers*. Generalized numbers and games are the subject of the book [](/refs/numbers-games/) by [John H. Conway](https://en.wikipedia.org/wiki/John_Horton_Conway).
 

@@ -78,7 +78,7 @@ Finally, how do we compute the quotient in step&nbsp;**G3**? That is in fact the
 
 Let us now consider computing the quotient in step&nbsp;**G3** in the case $n > 1$. We therefore assume $u = (u_n \ldots u_1 u_0)_b$, $u < b^{n+1}$, and $v = (v_{n-1} \ldots v_1 v_0)_b$, $b^{n-1} \leq v < b^n$, with $n \geq 2$ and $0 \leq \lfloor u/v \rfloor < b$.
 
-We wish to compute $q = \lfloor u/v \rfloor$ as fast as possible. How good is a 'first order' approximation, where we use just the two most-significant digits of $u$ and the most-significant digit of $v$: $(u_n b + u_{n-1})/v_{n-1}$? First of all, if $u_n = v_{n-1}$ this quantity equals $b$ and we know that $q \leq b-1$ by assumption, so let us therefore study
+We wish to compute $q = \lfloor u/v \rfloor$ as fast as possible. How good is a "first order" approximation, where we use just the two most-significant digits of $u$ and the most-significant digit of $v$: $(u_n b + u_{n-1})/v_{n-1}$? First of all, if $u_n = v_{n-1}$ this quantity equals $b$ and we know that $q \leq b-1$ by assumption, so let us therefore study
 
 $$
 \hat{q} = \text{min} \left( \left\lfloor \frac{u_n b + u_{n-1}}{v_{n-1}} \right\rfloor, b-1 \right)
@@ -128,7 +128,7 @@ $$
 
 which implies $v_{n-1} < \lfloor b/2 \rfloor$.&emsp;◼
 
-We would expect to come even closer if we consider the 'second order' approximate quotient,
+We would expect to come even closer if we consider the "second order" approximate quotient,
 
 $$
 \left\lfloor \frac{u_n b^2 + u_{n-1} b + u_{n-2}}{v_{n-1} b + v_{n-2}} \right\rfloor,

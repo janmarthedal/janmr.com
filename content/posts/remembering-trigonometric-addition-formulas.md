@@ -33,7 +33,7 @@ Flicking through [](/refs/pww2/) by Roger B. Nelsen, I saw the following wonderf
 
 (Attributed to the author himself.) It should be pretty much self-explanatory. Apart from using sine and cosine to assign side-lengths to the four relevant right-angled triangles, all you need know is that the sum of the angles in a triangle is equal to two right angles (to realize that the two $\alpha$-angles are indeed equal).
 
-Both volumes of [Proofs Without Words](/refs/pww1/) contain other “visual proofs” of the addition formulas.
+Both volumes of [Proofs Without Words](/refs/pww1/) contain other "visual proofs" of the addition formulas.
 Some of these can also be found [online](https://mathworld.wolfram.com/TrigonometricAdditionFormulas.html).
 
 How do you remember the addition formulas for sine and cosine?

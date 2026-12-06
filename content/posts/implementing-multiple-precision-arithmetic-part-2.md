@@ -73,9 +73,9 @@ Finally, how do we compute the quotient in step&nbsp;**G3**? That is in fact the
 
 Let us first consider computing the quotient of step&nbsp;**G3** in the special case $n=1$. So let us assume that $u < b^2$, $0 < v < b$ and $\lfloor u/v \rfloor < b$. As in [part 1](/posts/implementing-multiple-precision-arithmetic-part-1/) we wish to use $b = b_T$ for some intrinsic integer (C++) type `T`, and just as most CPUs have built-in instructions for the most basic addition, subtraction, and multiplication operations, this is also the case for division. More specifically, obtaining the quotient $q$ and remainder $r$ such that $u = q v + r$, where $0 \leq q < b$, $0 \leq r < v$, is a quite common instruction. And that instruction is exactly what we need in steps&nbsp;**G3** and&nbsp;**G4** above.
 
-However, it is not possible to access such an instruction directly through standard C++. As we did for multiplication, we therefore split $u$ and $v$ into smaller parts and do the operation at this smaller scale. So let us assume a number $h$ exists such that $h^2 = b$. We now set $u = (u'_3 u'_2 u'_1 u'_0)_h$ and $v = (v'_1 v'_0)_h$ and use the algorithms of this article on this representation. A 'simple division' is now of the type $(u'_3 h + u'_2)/v'_1$ and we can do that directly in C++.
+However, it is not possible to access such an instruction directly through standard C++. As we did for multiplication, we therefore split $u$ and $v$ into smaller parts and do the operation at this smaller scale. So let us assume a number $h$ exists such that $h^2 = b$. We now set $u = (u'_3 u'_2 u'_1 u'_0)_h$ and $v = (v'_1 v'_0)_h$ and use the algorithms of this article on this representation. A "simple division" is now of the type $(u'_3 h + u'_2)/v'_1$ and we can do that directly in C++.
 
-We will not go further into the implementation of 'double-precision division', but an example implementation is the function `double_div` of [`lowlevel_generic.hpp`](https://sourceforge.net/p/sputsoftnumbers/code/HEAD/tree/tags/0.1/src/detail/lowlevel_generic.hpp). You can also see the specialization of this routine for [x86](https://en.wikipedia.org/wiki/X86) processors with [GCC](https://gcc.gnu.org/) compilers in the file [`lowlevel_gcc_x86.hpp`](https://sourceforge.net/p/sputsoftnumbers/code/HEAD/tree/tags/0.1/src/detail/lowlevel_gcc_x86.hpp).
+We will not go further into the implementation of "double-precision division", but an example implementation is the function `double_div` of [`lowlevel_generic.hpp`](https://sourceforge.net/p/sputsoftnumbers/code/HEAD/tree/tags/0.1/src/detail/lowlevel_generic.hpp). You can also see the specialization of this routine for [x86](https://en.wikipedia.org/wiki/X86) processors with [GCC](https://gcc.gnu.org/) compilers in the file [`lowlevel_gcc_x86.hpp`](https://sourceforge.net/p/sputsoftnumbers/code/HEAD/tree/tags/0.1/src/detail/lowlevel_gcc_x86.hpp).
 
 For $n=1$ Algorithm G of the previous section can be greatly simplified if we are interested in just the quotient $q=(q_{n-1} \ldots q_1 q_0)_b$ and the remainder $0 \leq r < v$:
 
@@ -89,7 +89,7 @@ For $n=1$ Algorithm G of the previous section can be greatly simplified if we ar
 
 Let us now consider computing the quotient in step&nbsp;**G3** in the case $n > 1$. We therefore assume $u = (u_n \ldots u_1 u_0)_b$, $u < b^{n+1}$, and $v = (v_{n-1} \ldots v_1 v_0)_b$, $b^{n-1} \leq v < b^n$, with $n \geq 2$ and $0 \leq \lfloor u/v \rfloor < b$.
 
-We wish to compute $q = \lfloor u/v \rfloor$ as fast as possible. How good is a 'first order' approximation, where we use just the two most-significant digits of $u$ and the most-significant digit of $v$: $(u_n b + u_{n-1})/v_{n-1}$? First of all, if $u_n = v_{n-1}$ this quantity equals $b$ and we know that $q \leq b-1$ by assumption, so let us therefore study
+We wish to compute $q = \lfloor u/v \rfloor$ as fast as possible. How good is a "first order" approximation, where we use just the two most-significant digits of $u$ and the most-significant digit of $v$: $(u_n b + u_{n-1})/v_{n-1}$? First of all, if $u_n = v_{n-1}$ this quantity equals $b$ and we know that $q \leq b-1$ by assumption, so let us therefore study
 
 $$
 \hat{q} = \text{min} \left( \left\lfloor \frac{u_n b + u_{n-1}}{v_{n-1}} \right\rfloor, b-1 \right)
@@ -141,7 +141,7 @@ $$
 
 which implies $v_{n-1} < \lfloor b/2 \rfloor$.&emsp;◼
 
-We would expect to come even closer if we consider the 'second order' approximate quotient,
+We would expect to come even closer if we consider the "second order" approximate quotient,
 
 $$
 \left\lfloor \frac{u_n b^2 + u_{n-1} b + u_{n-2}}{v_{n-1} b + v_{n-2}} \right\rfloor,

@@ -136,7 +136,7 @@ env.addFilter("head", (array, n) => array.slice(0, n));
 env.addFilter("sourceLink", (path) => metadata.sourceBase + path);
 env.addFilter("updatesHeatmap", updatesHeatmap);
 
-const md = new MarkdownIt({ html: true, linkify: true }).use(markdownKaTeX).use(markdownDirectives).use(markdownRefLinks).use(markdownPrism, {
+const md = new MarkdownIt({ html: true, linkify: true, typographer: true }).use(markdownKaTeX).use(markdownDirectives).use(markdownRefLinks).use(markdownPrism, {
     highlightInlineCode: false,
     plugins: [],
     init: addPrismLean,

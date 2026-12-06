@@ -41,7 +41,7 @@ The third visualization is due to the 12. century Indian mathematician and astro
 
 Stephen Hawking, in [](/refs/hawking/),
 claims that Bhāskara did not show the figure to the right in Figure&nbsp;3,
-but simply said “see!”.
+but simply said "see!".
 Hawking then observes: If the sides of the triangles are $a$, $b$, and $c$,
 with $c$ the length of the hypotenuse and $a > b$, we have
 

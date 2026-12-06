@@ -37,7 +37,7 @@ What people do instead is use libraries such as [MathJax](https://www.mathjax.or
 
 However, putting math markup in a structured way inside `math` elements has many advantages, such as accessibility and search engines.
 
-So let's put the HTML inside the `math` element instead, alongside the MathML. [MathML has a feature](https://www.w3.org/TR/MathML3/chapter5.html) which makes it possible to include “alternate representations of an expression”. These alternate representations are put inside `annotation` or `annotation-xml` blocks. The example above could look like
+So let's put the HTML inside the `math` element instead, alongside the MathML. [MathML has a feature](https://www.w3.org/TR/MathML3/chapter5.html) which makes it possible to include "alternate representations of an expression". These alternate representations are put inside `annotation` or `annotation-xml` blocks. The example above could look like
 
 ``` xml
 <math display="block">
