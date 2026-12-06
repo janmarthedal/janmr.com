@@ -16,7 +16,7 @@ redirect: /posts/multiple-precision/02-addition/
 
 This post will cover a basic addition algorithm for multiple-precision non-negative integers.
 The algorithm is based upon that presented in Section 4.3.1, *The Classical Algorithms*,
-of [The Art of Computer Programming, Volume 2](/refs/taocp2/),
+of [](/refs/taocp2/),
 by [Donald E. Knuth](https://cs.stanford.edu/~knuth/).
 The notation and bounds used in this post were presented in a [previous post](/posts/multiple-precision/number-representation/).
 

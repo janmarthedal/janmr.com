@@ -27,7 +27,7 @@ $$
 
 By equating the real and imaginary parts you get the answer.
 
-Flicking through [Proofs Without Words II](/refs/pww2/) by Roger B. Nelsen, I saw the following wonderful figure. It could be a contender to an easier way to remember the addition formulas.
+Flicking through [](/refs/pww2/) by Roger B. Nelsen, I saw the following wonderful figure. It could be a contender to an easier way to remember the addition formulas.
 
 ::figure{src="/media/trigadd.svg" alt="Addition formulas for sine and cosine"}
 

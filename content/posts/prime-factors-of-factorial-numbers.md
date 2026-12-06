@@ -18,7 +18,7 @@ We will make use of the following fundamental theorem:
 
 > $p \mid a b$ for a prime $p$, then $p \mid a$ or $p \mid b$.
 
-(Here, $p \mid a$ means that $p$ divides $a$.) This is called Euclid's First Theorem or [Euclid's Lemma](https://en.wikipedia.org/wiki/Euclid's_lemma). For most, it is intuitively clear, but a proof can be found in, e.g., [Hardy and Wright: An Introduction to the Theory of Numbers](/refs/hardy-wright).
+(Here, $p \mid a$ means that $p$ divides $a$.) This is called Euclid's First Theorem or [Euclid's Lemma](https://en.wikipedia.org/wiki/Euclid's_lemma). For most, it is intuitively clear, but a proof can be found in, e.g., [Hardy and Wright: An Introduction to the Theory of Numbers](/refs/hardy-wright/).
 
 An application of this theorem to factorial numbers is that if a prime $p$ is a divisor of $n!$ then $p$ must be a divisor of at least one of the numbers $1, 2, \ldots, n$. This immediately implies
 
@@ -52,7 +52,7 @@ $$
 d_p(n!) = \sum_{k=1}^\infty \left\lfloor \frac{n}{p^k} \right\rfloor = \sum_{k=1}^{\lfloor \log_p(n) \rfloor} \left\lfloor \frac{n}{p^k} \right\rfloor. \tag{1}
 $$
 
-This identity was found by the french mathematician [Adrien-Marie Legendre](https://en.wikipedia.org/wiki/Adrien-Marie_Legendre) and is also called [Legendre's formula](https://en.wikipedia.org/wiki/Legendre's_formula) (see also [Proofs From The Book](/refs/proofs-from-the-book), page 10).
+This identity was found by the french mathematician [Adrien-Marie Legendre](https://en.wikipedia.org/wiki/Adrien-Marie_Legendre) and is also called [Legendre's formula](https://en.wikipedia.org/wiki/Legendre's_formula) (see also [](/refs/proofs-from-the-book/), page 10).
 
 Doing this for all primes in our example, we get
 

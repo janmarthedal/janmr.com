@@ -1,6 +1,6 @@
 ---
 layout: reference
-title: Proofs without Words II
+title: Proofs Without Words II
 date: '2000'
 authors:
   - Roger B. Nelsen

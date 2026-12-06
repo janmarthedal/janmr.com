@@ -11,8 +11,7 @@ og:
 mastodon: https://mathstodon.xyz/@janmr/116205066688396603
 redirect: /blog/2014/04/bresenhams-line-algorithm/
 ---
-In 1965 Jack Elton Bresenham published the paper *[Algorithm for computer control of a digital
-plotter](/refs/bresenham65/)* in the IBM Systems Journal, volume&nbsp;4, number&nbsp;1.
+In 1965 Jack Elton Bresenham published the paper *[](/refs/bresenham65/)* in the IBM Systems Journal, volume&nbsp;4, number&nbsp;1.
 It explained how a line could be approximated on an integer grid.
 The algorithm is still used today as a [rasterization](https://en.wikipedia.org/wiki/Rasterisation)
 technique for rendering lines on video displays or printers.

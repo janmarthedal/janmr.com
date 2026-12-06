@@ -15,7 +15,7 @@ redirect: /posts/multiple-precision/06-basic-long-division/
 We consider the task of dividing a positive integer $u$ by another positive integer $v$, thus obtaining a quotient $q=\lfloor u/v \rfloor$ and a remainder $r$ such that $u = q v + r$ with $0 \leq r < v$.
 
 The method presented here is based on *The Classical Algorithms*, Section&nbsp;4.3.1,
-of [The Art of Computer Programming, Volume&nbsp;2](/refs/taocp2/),
+of [](/refs/taocp2/),
 by [Donald E. Knuth](https://cs.stanford.edu/~knuth/).
 The material is quite theory-heavy and if you are just looking for the main algorithm,
 you can skip to the bottom and [Algorithm&nbsp;L](#algorithm-L).

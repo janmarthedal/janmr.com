@@ -146,7 +146,7 @@ $$
 C_3(m,n) = \sum_{k=1}^m \left\{ {n \atop k} \right\}.
 $$
 
-You can read more about Sterling numbers in, e.g., [Concrete Mathematics](/refs/concrete/) by Graham, Knuth, and Patashnik.
+You can read more about Sterling numbers in, e.g., [](/refs/concrete/) by Graham, Knuth, and Patashnik.
 
 ### Integer Compositions (10)
 
@@ -233,4 +233,4 @@ All twelve case can be summarized in the following table:
 </tbody>
 </table>
 
-This table also appears in Section&nbsp;7.2.1.4 of [The Art of Computer Programming, Volume&nbsp;4A](/refs/taocp4a/) by [Donald E. Knuth](https://cs.stanford.edu/~knuth/) where The Twelvefold Way is briefly mentioned. The Twelvefold Way is originally treated in the book [Enumerative Combinatorics, Volume&nbsp;1](/refs/stanley97/) by [Richard P. Stanley](https://math.mit.edu/~rstan/).
+This table also appears in Section&nbsp;7.2.1.4 of [](/refs/taocp4a/) by [Donald E. Knuth](https://cs.stanford.edu/~knuth/) where The Twelvefold Way is briefly mentioned. The Twelvefold Way is originally treated in the book [](/refs/stanley97/) by [Richard P. Stanley](https://math.mit.edu/~rstan/).

@@ -34,7 +34,7 @@ $$
 a(n) \geq \lceil \log_2(n) \rceil \quad . \tag{1}
 $$
 
-(This, and other results related to the evaluation of powers and addition chains can be found in [The Art of Computer Programming, Volume 2](/refs/taocp2), Section 4.6.3.)
+(This, and other results related to the evaluation of powers and addition chains can be found in [](/refs/taocp2/), Section 4.6.3.)
 
 An algorithm that comes close to this optimal bound is the binary method, which relies on these simple relations:
 

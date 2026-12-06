@@ -1,6 +1,6 @@
 ---
 layout: reference
-title: God Created The Integers
+title: God Created the Integers
 date: '2007'
 authors:
   - Stephen Hawking

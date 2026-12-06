@@ -44,7 +44,7 @@ I would recommend it to anyone interested in mathematics and who has some basic 
 Book facts:
 
 *   Author: [John Derbyshire](https://www.johnderbyshire.com/).
-*   Book title: [Prime Obsession](/refs/derbyshire03/).
+*   Book title: [](/refs/derbyshire03/).
 *   Publication year: 2004.
 *   Publisher: Plume Books.
 *   ISBN: Paperback [0452285259](https://en.wikipedia.org/w/index.php?title=Special:BookSources&isbn=0452285259).

@@ -18,6 +18,7 @@ import { jsDateToISO } from "./date-to-iso";
 import { updatesHeatmap } from "./updates-heatmap";
 import { addPrismLean } from "./prism-lean";
 import { markdownFigure } from "./markdown-figure";
+import { markdownRefLinks, type RefLinksEnv } from "./markdown-ref-links";
 
 const SOURCE_DIR = "content";
 const COPY_PATTERNS = [
@@ -135,7 +136,7 @@ env.addFilter("head", (array, n) => array.slice(0, n));
 env.addFilter("sourceLink", (path) => metadata.sourceBase + path);
 env.addFilter("updatesHeatmap", updatesHeatmap);
 
-const md = new MarkdownIt({ html: true, linkify: true }).use(markdownKaTeX).use(markdownFigure).use(markdownPrism, {
+const md = new MarkdownIt({ html: true, linkify: true }).use(markdownKaTeX).use(markdownFigure).use(markdownRefLinks).use(markdownPrism, {
     highlightInlineCode: false,
     plugins: [],
     init: addPrismLean,
@@ -255,10 +256,13 @@ function truncateLinkText(s: string): string {
     return text;
 }
 
-function processMarkdown(pages: Array<Page>) {
+function processMarkdown(pages: Array<Page>, refMap: Map<string, Page>) {
+    const env: RefLinksEnv = {
+        refTitle: (href) => refMap.get(normalizeLocalLink(href))?.title,
+    };
     for (const page of pages) {
         if (page.extension === ".md") {
-            page.content = md.render(page.content);
+            page.content = md.render(page.content, { ...env });
             page.extension = ".html";
         }
     }
@@ -507,7 +511,7 @@ async function run() {
 
     decoratePosts(publishPages, refMap);
     decorateSeriesBreadcrumbs(publishPages);
-    processMarkdown(pages);
+    processMarkdown(pages, refMap);
     decorateUpdates(updates);
     decorateNotes(notes);
     decorateUnicodePage(pages);

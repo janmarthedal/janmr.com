@@ -56,6 +56,6 @@ Some rules of thumb for choosing $\epsilon_{\text{rel}}$ and $\epsilon_{\text{ab
 
 Some extra resources to check out:
 - [Comparing Floating Point Numbers](https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/) by Bruce Dawson.
-- [The Art of Computer Programming, Volume&nbsp;2](/refs/taocp2/), Section&nbsp;4.2.2, by Donald&nbsp;E. Knuth.
+- [](/refs/taocp2/), Section&nbsp;4.2.2, by Donald&nbsp;E. Knuth.
 - [Theory behind floating point comparisons](https://www.boost.org/doc/libs/1_83_0/libs/test/doc/html/boost_test/testing_tools/extended_comparison/floating_point/floating_points_comparison_theory.html) from the Boost C++ library.
-- [What Every Computer Scientist Should Know About Floating-Point Arithmetic](/refs/floating-point-arithmetic/) by David Goldberg.
+- [](/refs/floating-point-arithmetic/) by David Goldberg.
