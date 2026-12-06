@@ -96,7 +96,7 @@ $$
 \begin{aligned} u - \hat{q} v &\leq u - \hat{q} v_{n-1} b^{n-1} \\ &\leq u_n b^n + \cdots + u_0 - (u_n b + u_{n-1} - v_{n-1} + 1) b^{n-1} \\ &= u_{n-2} b^{n-2} + \cdots + u_0 - b^{n-1} + v_{n-1} b^{n-1} < v_{n-1} b^{n-1} \leq v. \end{aligned}
 $$
 
-So $u - \hat{q} v < v$ and since $0 \leq u - q v < v$ we must have $q \leq \hat{q}$.&emsp;&#9724;
+So $u - \hat{q} v < v$ and since $0 \leq u - q v < v$ we must have $q \leq \hat{q}$.&emsp;◼
 
 If $u$ and $v$ are scaled appropriately, $\hat{q}$ will never be too large, either.
 
@@ -126,7 +126,7 @@ $$
 b-4 \geq \hat{q}-3 \geq q = \lfloor u/v \rfloor \geq 2(v_{n-1}-1),
 $$
 
-which implies $v_{n-1} < \lfloor b/2 \rfloor$.&emsp;&#9724;
+which implies $v_{n-1} < \lfloor b/2 \rfloor$.&emsp;◼
 
 We would expect to come even closer if we consider the 'second order' approximate quotient,
 
@@ -156,7 +156,7 @@ $$
 \begin{aligned} u - \hat{q} v &\leq u - \hat{q} v_{n-1} b^{n-1} - \hat{q} v_{n-2} b^{n-2} \\ &=    b^{n-1} (u_n b + u_{n-1} - \hat{q} v_{n-1}) + u_{n-2} b^{n-2} + \cdots + u_0 - \hat{q} v_{n-2} b^{n-2} \\ &<    b^{n-1} \hat{r} + u_{n-2} b^{n-2} + b^{n-2} - \hat{q} v_{n-2} b^{n-2} \\ &=    b^{n-2} (\hat{r} b + u_{n-2} - \hat{q} v_{n-2} + 1) \leq 0. \end{aligned}
 $$
 
-So $u - \hat{q} v < 0 \leq u - q v$ which implies $q < \hat{q}$.&emsp;&#9724;
+So $u - \hat{q} v < 0 \leq u - q v$ which implies $q < \hat{q}$.&emsp;◼
 
 **Theorem 4.** Let $\hat{q}$ be any approximate quotient and $\hat{r}$ the corresponding first order residual. Now if $\hat{q} v_{n-2} \leq b \hat{r} + u_{n-2}$ then $\hat{q} \leq q+1$.
 
@@ -166,7 +166,7 @@ $$
 \begin{aligned} u &< (q+1) v \leq (\hat{q}-1) v < \hat{q} (v_{n-1} b^{n-1} + v_{n-2} b^{n-2} + b^{n-2}) - v \\ &< \hat{q} v_{n-1} b^{n-1} + \hat{q} v_{n-2} b^{n-2} + b^{n-1} - v \\ &\leq \hat{q} v_{n-1} b^{n-1} + (b \hat{r} + u_{n-2}) b^{n-2} + b^{n-1} - v \\ &= u_n b^n + u_{n-1} b^{n-1} + u_{n-2} b^{n-2} + b^{n-1} - v \\ &\leq u_n b^n + u_{n-1} b^{n-1} + u_{n-2} b^{n-2} \leq u. \end{aligned}
 $$
 
-This claims that $u < u$, a contradiction, so our assumption $\hat{q} \geq q+2$ must have been wrong.&emsp;&#9724;
+This claims that $u < u$, a contradiction, so our assumption $\hat{q} \geq q+2$ must have been wrong.&emsp;◼
 
 We now have the following procedure for computing $\hat{q}$, a very close estimate to $q$:
 

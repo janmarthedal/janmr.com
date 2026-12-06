@@ -136,7 +136,7 @@ R = scipy.integrate.solve_ivp(
 
 By plotting each of the sampled solutions, we can view an animation of the solution:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bPvn7JPxlAo?si=wKqLImetESI5JO0q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+::iframe{src="https://www.youtube-nocookie.com/embed/bPvn7JPxlAo" title="Animation of the wave equation on the unit square"}
 
 (The plotting was done using
 [`matplotlib`](https://matplotlib.org/stable/api/_as_gen/mpl_toolkits.mplot3d.axes3d.Axes3D.plot_wireframe.html)

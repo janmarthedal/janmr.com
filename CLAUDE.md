@@ -66,8 +66,15 @@ Leaf directives (generic directives syntax, one line each) are handled by
 - `::figure`: a figure with a caption (the `[…]` part) is numbered "Figure N."
   in document order within the page; leave out `[…]` for an unnumbered figure.
   Other attributes: `href` (links the image), `.class` and `#id` (both on
-  `<figure>`; `.w30` sizes the image). Figures with other content (iframes,
-  web components, inline SVG) are still raw `<figure>` HTML.
+  `<figure>`; `.w30` sizes the image). Figures with other content (web
+  components, inline SVG) are still raw `<figure>` HTML.
+- `::iframe`: an embedded page (interactive graphics, YouTube) in a
+  `<figure>`, full width, e.g.
+  `::iframe{src="/media/intgfx/x.html" ratio=4/3}`. `ratio` (width/height,
+  default `16/9`) sets the CSS `aspect-ratio`; `title` is passed on to the
+  `<iframe>` (describe the content, for screen readers). Embed YouTube from
+  `www.youtube-nocookie.com/embed/<id>`, without the `?si=` share parameter. An optional `[…]` caption
+  is numbered as for `::figure`.
 - `::cover`: the cover of a book in `content/refs/`, floated right and linked
   to its reference page; the image is `/media/books/<ref>.jpg`.
 

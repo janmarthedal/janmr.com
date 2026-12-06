@@ -14,6 +14,13 @@ type MarkdownItInstance = InstanceType<typeof MarkdownIt>;
 //     caption (the [...] part, even if empty) is numbered "Figure N." in
 //     document order; one without a caption is not numbered.
 //
+//   ::iframe[Optional caption]{src="/media/intgfx/x.html" ratio=4/3}
+//
+//     An embedded page in a <figure>, full width, with its height set by the
+//     CSS aspect-ratio given as ratio (width/height, default 16/9). The
+//     optional title is passed on to the <iframe>; .class and #id go on the
+//     <figure>. The caption is numbered like a ::figure caption.
+//
 //   ::cover{ref=taocp2}
 //
 //     The cover of a book in /refs/, floated right and linked to the
@@ -96,27 +103,49 @@ type Handler = (state: MarkdownIt.StateBlock, directive: LeafDirective, map: [nu
 function figure(state: MarkdownIt.StateBlock, d: LeafDirective, map: [number, number]) {
     if (!d.attrs.src) throw new Error(`Figure directive without src: ${d.line}`);
 
+    pushFigureOpen(state, d, map);
+    const image = state.push("figure_image", "img", 0);
+    image.meta = d.attrs;
+
+    pushCaption(state, d, map);
+    state.push("figure_close", "figure", -1);
+}
+
+function pushFigureOpen(state: MarkdownIt.StateBlock, d: LeafDirective, map: [number, number]) {
     const open = state.push("figure_open", "figure", 1);
     open.map = map;
     open.block = true;
     if (d.id) open.attrSet("id", d.id);
     if (d.classes.length) open.attrSet("class", d.classes.join(" "));
+}
 
-    const image = state.push("figure_image", "img", 0);
-    image.meta = d.attrs;
+// A caption (even an empty one) makes the figure numbered.
+function pushCaption(state: MarkdownIt.StateBlock, d: LeafDirective, map: [number, number]) {
+    if (d.label === null) return;
+    const env = state.env as { figureCount?: number };
+    env.figureCount = (env.figureCount ?? 0) + 1;
+    const captionOpen = state.push("figcaption_open", "figcaption", 1);
+    captionOpen.meta = { number: env.figureCount, empty: d.label === "" };
+    const inline = state.push("inline", "", 0);
+    inline.content = d.label;
+    inline.map = map;
+    inline.children = [];
+    state.push("figcaption_close", "figcaption", -1);
+}
 
-    if (d.label !== null) {
-        const env = state.env as { figureCount?: number };
-        env.figureCount = (env.figureCount ?? 0) + 1;
-        const captionOpen = state.push("figcaption_open", "figcaption", 1);
-        captionOpen.meta = { number: env.figureCount, empty: d.label === "" };
-        const inline = state.push("inline", "", 0);
-        inline.content = d.label;
-        inline.map = map;
-        inline.children = [];
-        state.push("figcaption_close", "figcaption", -1);
-    }
+const IFRAME_ATTRS = new Set(["src", "ratio", "title"]);
 
+function iframe(state: MarkdownIt.StateBlock, d: LeafDirective, map: [number, number]) {
+    if (!d.attrs.src) throw new Error(`Iframe directive without src: ${d.line}`);
+    const unknown = Object.keys(d.attrs).filter((k) => !IFRAME_ATTRS.has(k));
+    if (unknown.length) throw new Error(`Iframe directive with unknown attribute ${unknown.join(", ")}: ${d.line}`);
+    const ratio = d.attrs.ratio ?? "16/9";
+    if (!/^\d+(\.\d+)?(\/\d+(\.\d+)?)?$/.test(ratio)) throw new Error(`Iframe directive with invalid ratio: ${d.line}`);
+
+    pushFigureOpen(state, d, map);
+    const frame = state.push("figure_iframe", "iframe", 0);
+    frame.meta = { ...d.attrs, ratio };
+    pushCaption(state, d, map);
     state.push("figure_close", "figure", -1);
 }
 
@@ -132,7 +161,7 @@ function cover(state: MarkdownIt.StateBlock, d: LeafDirective, map: [number, num
     token.meta = { href, src: `/media/books/${ref}.jpg`, alt: `Cover of ${title}` };
 }
 
-const HANDLERS: Record<string, Handler> = { figure, cover };
+const HANDLERS: Record<string, Handler> = { figure, iframe, cover };
 
 export const markdownDirectives = (md: MarkdownItInstance) => {
     const names = new Set(Object.keys(HANDLERS));
@@ -157,6 +186,13 @@ export const markdownDirectives = (md: MarkdownItInstance) => {
         const { src, alt = "", href } = tokens[idx].meta as Record<string, string>;
         const img = `<img src="${escape(src)}" alt="${escape(alt)}">`;
         return (href ? `<a href="${escape(href)}">${img}</a>` : img) + "\n";
+    };
+
+    md.renderer.rules.figure_iframe = (tokens, idx) => {
+        const { src, ratio, title } = tokens[idx].meta as Record<string, string>;
+        let attrs = `src="${escape(src)}" style="aspect-ratio: ${ratio}"`;
+        if (title) attrs += ` title="${escape(title)}"`;
+        return `<iframe ${attrs} allowfullscreen></iframe>\n`;
     };
 
     md.renderer.rules.figcaption_open = (tokens, idx) => {

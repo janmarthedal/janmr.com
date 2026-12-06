@@ -12,9 +12,7 @@ og:
 mastodon: https://mathstodon.xyz/@janmr/116142145573769993
 redirect: /blog/2014/04/archimedes-twin-circles-illustrated/
 ---
-<figure>
-  <div class="aspect-ratio" style="padding-bottom: 55%"><iframe src="/media/intgfx/archimedes-twin-circles.html"></iframe></div>
-</figure>
+::iframe{src="/media/intgfx/archimedes-twin-circles.html" ratio=20/11}
 
 [Twin circles](https://en.wikipedia.org/wiki/Twin_circles):
 The green circles will always be of equal size (try clicking on the canvas or move the vertical line by dragging the bottom knob).

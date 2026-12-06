@@ -53,6 +53,6 @@ and a number $r$, $1 \leq r \leq n$, this algorithm generates all *r*-permutatio
  2. If $a_{r-1} < a_{n-1}$, then swap $a_{r-1} \leftrightarrow a_j$, where $j \geq r$ is the smallest subscript such that $a_{r-1} < a_j$, and go to Step 1.
  3. Reverse the subsequence $(a_r, \ldots, a_{n-1})$.
  4. Find the greatest subscript $j < r$ such that $a_{j-1} < a_j$. If no such subscript exists, terminate the algorithm. Otherwise find the greatest subscript $l$ such that $a_l > a_{j-1}$ and swap $a_{j-1} \leftrightarrow a_l$.
- 5. Reverse the subsequence $(a_j, \ldots, a_{n-1})$ and return to Step 1.&emsp;&#9724;
+ 5. Reverse the subsequence $(a_j, \ldots, a_{n-1})$ and return to Step 1.&emsp;◼
 
 Since the elements need to be compared to each other, a restriction must be put on the elements. In Rust, the requirement needed for the elements is the [Ord trait](https://doc.rust-lang.org/std/cmp/trait.Ord.html) (total order). [An implementation in Rust](https://github.com/janmarthedal/snippets/blob/master/rust/generate/permutations/src/lib.rs) can be found in my snippets repository.

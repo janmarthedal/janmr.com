@@ -109,7 +109,7 @@ u - \hat{q} v &\leq u - \hat{q} v_{n-1} b^{n-1} \\
 \end{aligned}
 $$
 
-So $u - \hat{q} v < v$ and since $0 \leq u - q v < v$ we must have $q \leq \hat{q}$.&emsp;&#9724;
+So $u - \hat{q} v < v$ and since $0 \leq u - q v < v$ we must have $q \leq \hat{q}$.&emsp;◼
 
 If $u$ and $v$ are scaled appropriately, $\hat{q}$ will never be too large, either.
 
@@ -139,7 +139,7 @@ $$
 b-4 \geq \hat{q}-3 \geq q = \lfloor u/v \rfloor \geq 2(v_{n-1}-1),
 $$
 
-which implies $v_{n-1} < \lfloor b/2 \rfloor$.&emsp;&#9724;
+which implies $v_{n-1} < \lfloor b/2 \rfloor$.&emsp;◼
 
 We would expect to come even closer if we consider the 'second order' approximate quotient,
 
@@ -174,7 +174,7 @@ u - \hat{q} v &\leq u - \hat{q} v_{n-1} b^{n-1} - \hat{q} v_{n-2} b^{n-2} \\
 \end{aligned}
 $$
 
-So $u - \hat{q} v < 0 \leq u - q v$ which implies $q < \hat{q}$.&emsp;&#9724;
+So $u - \hat{q} v < 0 \leq u - q v$ which implies $q < \hat{q}$.&emsp;◼
 
 **Theorem 4.** Let $\hat{q}$ be any approximate quotient and $\hat{r}$ the corresponding first order residual. Now if $\hat{q} v_{n-2} \leq b \hat{r} + u_{n-2}$ then $\hat{q} \leq q+1$.
 
@@ -190,7 +190,7 @@ u &< (q+1) v \leq (\hat{q}-1) v < \hat{q} (v_{n-1} b^{n-1} + v_{n-2} b^{n-2} + b
 \end{aligned}
 $$
 
-This claims that $u < u$, a contradiction, so our assumption $\hat{q} \geq q+2$ must have been wrong.&emsp;&#9724;
+This claims that $u < u$, a contradiction, so our assumption $\hat{q} \geq q+2$ must have been wrong.&emsp;◼
 
 We now have the following procedure for computing $\hat{q}$, a very close estimate to $q$:
 

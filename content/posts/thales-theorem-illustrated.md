@@ -13,9 +13,7 @@ og:
 mastodon: https://mathstodon.xyz/@janmr/116056275448741940
 redirect: /blog/2014/04/thales-theorem-illustrated/
 ---
-<figure>
-  <div class="aspect-ratio" style="padding-bottom: 55%"><iframe src="/media/intgfx/thales-theorem.html"></iframe></div>
-</figure>
+::iframe{src="/media/intgfx/thales-theorem.html" ratio=20/11}
 
 [Thales' Theorem](https://en.wikipedia.org/wiki/Thales%27s_theorem): If A, B and C are points on a circle with the segment AC as a diameter, then the angle ∠ABC is a right angle (try dragging the point at B).
 
