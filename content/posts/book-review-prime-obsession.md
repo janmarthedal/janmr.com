@@ -39,7 +39,7 @@ This is a good book. While describing the history and mathematics of the Riemann
 
 I would recommend it to anyone interested in mathematics and who has some basic mathematical knowledge.
 
-> *If I were to awaken after having slept for a thousand years, my first question would be: Has the Riemann hypothesis been proven?* &#8212; David Hilbert (Quoted in <a href="https://en.wikipedia.org/wiki/Special:BookSources/0306454041">Mathematical Mysteries: The Beauty and Magic of Numbers</a>)
+> *If I were to awaken after having slept for a thousand years, my first question would be: Has the Riemann hypothesis been proven?* &#8212; David Hilbert (Quoted in [Mathematical Mysteries: The Beauty and Magic of Numbers](https://en.wikipedia.org/wiki/Special:BookSources/0306454041))
 
 Book facts:
 

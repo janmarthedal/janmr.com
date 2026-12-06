@@ -18,7 +18,7 @@ We will make use of the following fundamental theorem:
 
 > $p \mid a b$ for a prime $p$, then $p \mid a$ or $p \mid b$.
 
-(Here, $p \mid a$ means that $p$ divides $a$.) This is called Euclid's First Theorem or [Euclid's Lemma](https://en.wikipedia.org/wiki/Euclid's_lemma). For most, it is intuitively clear, but a proof can be found in, e.g., <a href="/refs/hardy-wright">Hardy and Wright: An Introduction to the Theory of Numbers</a>.
+(Here, $p \mid a$ means that $p$ divides $a$.) This is called Euclid's First Theorem or [Euclid's Lemma](https://en.wikipedia.org/wiki/Euclid's_lemma). For most, it is intuitively clear, but a proof can be found in, e.g., [Hardy and Wright: An Introduction to the Theory of Numbers](/refs/hardy-wright).
 
 An application of this theorem to factorial numbers is that if a prime $p$ is a divisor of $n!$ then $p$ must be a divisor of at least one of the numbers $1, 2, \ldots, n$. This immediately implies
 

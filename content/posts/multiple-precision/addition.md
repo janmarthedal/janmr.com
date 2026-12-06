@@ -12,7 +12,7 @@ og:
   image: /media/og/multiple-precision-02.png
 redirect: /posts/multiple-precision/02-addition/
 ---
-<div class="pull-right"><a href="https://en.wikipedia.org/wiki/Special:BookSources/0201896842"><img src="/media/books/taocp2.jpg" alt=""></a></div>
+<div class="pull-right"><a href="/refs/taocp2"><img src="/media/books/taocp2.jpg" alt=""></a></div>
 
 This post will cover a basic addition algorithm for multiple-precision non-negative integers.
 The algorithm is based upon that presented in Section 4.3.1, *The Classical Algorithms*,

@@ -41,6 +41,6 @@ $$
 n! \sim \sqrt{2 \pi n} \left(\frac{n}{e}\right)^n.
 $$
 
-See, e.g., exercise 1.2.11.2&ndash;5 in <a href="/refs/taocp1">The Art of Computer Programming, Volume 1</a>.
+See, e.g., exercise 1.2.11.2&ndash;5 in [The Art of Computer Programming, Volume 1](/refs/taocp1).
 
 You can watch the lecture by Knuth [online](https://www.youtube.com/watch?v=cI6tt9QfRdo). I highly recommend it.
