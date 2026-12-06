@@ -16,7 +16,7 @@ layout: page
 * [Project Gutenberg: Mathematics](https://www.gutenberg.org/ebooks/bookshelf/672)
 
 ## Computer Science
-* [Algorithms from &#8220;The Book&#8221;](https://cstheory.stackexchange.com/questions/189/algorithms-from-the-book)
+* [Algorithms from "The Book"](https://cstheory.stackexchange.com/questions/189/algorithms-from-the-book)
 * [Computer science books everyone ](https://cstheory.stackexchange.com/questions/3253/what-books-should-everyone-read)[should read](https://cstheory.stackexchange.com/questions/3253/what-books-should-everyone-read)
 * [Computer science papers everyone should read](https://cstheory.stackexchange.com/questions/1168/what-papers-should-everyone-read)
 * [Freely available programming books](https://github.com/EbookFoundation/free-programming-books/)
