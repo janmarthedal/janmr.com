@@ -22,9 +22,9 @@ How do you efficiently compute $x^n$ for a positive integer $n$? Take $x^{15}$ a
 * $t_4=t_3 \cdot t_3 = x^{10}$
 * $t_5=t_3 \cdot t_4 = x^{15}$
 
-A shorter way to write this is $x^1,x^2,x^3,x^5,x^{10},x^{15}$, where each quantity is obtained by multiplying two of the previous quantities together. We can write it even shorter as 1,2,3,5,10,15, where only the exponents are written. Here each number is obtained by adding together two of the previous numbers. This is called an [addition chain](https://en.wikipedia.org/wiki/Addition_chain) and is at the heart of studying the optimal way of evaluating powers. There is no simple expression that computes the minimal number of multiplications $a(n)$ needed to evaluate $x$<sup>$n$</sup>. A [list](https://oeis.org/A003313), however, is available from [The On-Line Encyclopedia of Integer Sequences](https://oeis.org), where the first 40 entries are
+A shorter way to write this is $x^1,x^2,x^3,x^5,x^{10},x^{15}$, where each quantity is obtained by multiplying two of the previous quantities together. We can write it even shorter as 1,2,3,5,10,15, where only the exponents are written. Here each number is obtained by adding together two of the previous numbers. This is called an [addition chain](https://en.wikipedia.org/wiki/Addition_chain) and is at the heart of studying the optimal way of evaluating powers. There is no simple expression that computes the minimal number of multiplications $a(n)$ needed to evaluate $x^n$. A [list](https://oeis.org/A003313), however, is available from [The On-Line Encyclopedia of Integer Sequences](https://oeis.org), where the first 40 entries are
 
-<p style="padding: 0 1em;">0, 1, 2, 2, 3, 3, 4, 3, 4, 4, 5, 4, 5, 5, 5, 4, 5, 5, 6, 5, 6, 6, 6, 5, 6, 6, 6, 6, 7, 6, 7, 5, 6, 6, 7, 6, 7, 7, 7, 6, &#8230;</p>
+0, 1, 2, 2, 3, 3, 4, 3, 4, 4, 5, 4, 5, 5, 5, 4, 5, 5, 6, 5, 6, 6, 6, 5, 6, 6, 6, 6, 7, 6, 7, 5, 6, 6, 7, 6, 7, 7, 7, 6, …
 
 We see that $a(15)=5$, which shows that the addition chain 1,2,3,5,10,15 is indeed the shortest possible, and it follows that the procedure shown above to compute $x^{15}$ required the minimal number of multiplications.
 

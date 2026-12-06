@@ -17,40 +17,12 @@ Getting introduced to The Twelvefold Way was a real eye-opener in this regard. I
 
 All cases are shown and numbered in this table:
 
-<table>
-<tbody>
-<tr>
-<td>balls per urn</td>
-<td>unrestricted</td>
-<td>&le; 1</td>
-<td>&ge; 1</td>
-</tr>
-<tr>
-<td><em>n</em> labeled balls, <em>m</em> labeled urns</td>
-<td>(1)</td>
-<td>(5)</td>
-<td>(9)</td>
-</tr>
-<tr>
-<td><em>n</em> unlabeled balls, <em>m</em> labeled urns</td>
-<td>(2)</td>
-<td>(6)</td>
-<td>(10)</td>
-</tr>
-<tr>
-<td><em>n</em> labeled balls, <em>m</em> unlabeled urns</td>
-<td>(3)</td>
-<td>(7)</td>
-<td>(11)</td>
-</tr>
-<tr>
-<td><em>n</em> unlabeled balls, <em>m</em> unlabeled urns</td>
-<td>(4)</td>
-<td>(8)</td>
-<td>(12)</td>
-</tr>
-</tbody>
-</table>
+| balls per urn | unrestricted | $\leq 1$ | $\geq 1$ |
+|---|---|---|---|
+| $n$ labeled balls, $m$ labeled urns | (1) | (5) | (9) |
+| $n$ unlabeled balls, $m$ labeled urns | (2) | (6) | (10) |
+| $n$ labeled balls, $m$ unlabeled urns | (3) | (7) | (11) |
+| $n$ unlabeled balls, $m$ unlabeled urns | (4) | (8) | (12) |
 
 I will now consider each one. Not row- or columnwise, but in a rather thematic way. The number of arrangements will be denoted $C_k(m,n)$ for $m$ urns, $n$ balls, for each case $k = 1, 2, \ldots, 12$.
 
@@ -152,9 +124,9 @@ You can read more about Sterling numbers in, e.g., [](/refs/concrete/) by Graham
 
 If unlabeled balls have to be placed in labeled urns with at least one ball in each urn, we can visualize an arrangement like this,
 
-<div style="text-align: center;"><strong>OO|O|OOO|OO</strong>,</div>
+$$\mathbf{OO|O|OOO|OO},$$
 
-meaning 2 balls in the first urn, 1 in the second, 3 in the third, and 2 in the fourth urn ($m$=4 and $n$=8 in this example). So counting the arrangements for Case 10 is equivalent to counting how many ways we can place $m$-1 seperators, <span>"<strong>|</strong>"</span>, among the $n$-1 places in between the **O**'s, leading to
+meaning 2 balls in the first urn, 1 in the second, 3 in the third, and 2 in the fourth urn ($m$=4 and $n$=8 in this example). So counting the arrangements for Case 10 is equivalent to counting how many ways we can place $m$-1 seperators, "**|**", among the $n$-1 places in between the **O**'s, leading to
 
 $$
 C_{10}(m,n) = {n-1 \choose m-1}, \quad n \geq m.
@@ -198,39 +170,11 @@ $$
 
 All twelve case can be summarized in the following table:
 
-<table>
-<tbody>
-<tr>
-<td>balls per urn</td>
-<td>unrestricted</td>
-<td>&le; 1</td>
-<td>&ge; 1</td>
-</tr>
-<tr>
-<td><em>n</em> labeled balls, <em>m</em> labeled urns</td>
-<td><em>n</em>-tuples of <em>m</em> things</td>
-<td><em>n</em>-permutations of <em>m</em> things</td>
-<td>Set partitions of {1, &#8230;, <em>n</em>} into <em>m</em> ordered parts</td>
-</tr>
-<tr>
-<td><em>n</em> unlabeled balls, <em>m</em> labeled urns</td>
-<td><em>n</em>-multicombinations of <em>m</em> things</td>
-<td><em>n</em>-combinations of <em>m</em> things</td>
-<td>Compositions of <em>n</em> into <em>m</em> parts</td>
-</tr>
-<tr>
-<td><em>n</em> labeled balls, <em>m</em> unlabeled urns</td>
-<td>Set partitions of {1, &#8230;, <em>n</em>} into &le; <em>m</em> parts</td>
-<td><em>n</em> pigeons into <em>m</em> holes</td>
-<td>Set partitions of {1, &#8230;, <em>n</em>} into <em>m</em> parts</td>
-</tr>
-<tr>
-<td><em>n</em> unlabeled balls, <em>m</em> unlabeled urns</td>
-<td>Partitions of <em>n</em> into &le; <em>m</em> parts</td>
-<td><em>n</em> pigeons into <em>m</em> holes</td>
-<td>Partitions of <em>n</em> into <em>m</em> parts</td>
-</tr>
-</tbody>
-</table>
+| balls per urn | unrestricted | $\leq 1$ | $\geq 1$ |
+|---|---|---|---|
+| $n$ labeled balls, $m$ labeled urns | $n$-tuples of $m$ things | $n$-permutations of $m$ things | Set partitions of $\{1, \ldots, n\}$ into $m$ ordered parts |
+| $n$ unlabeled balls, $m$ labeled urns | $n$-multicombinations of $m$ things | $n$-combinations of $m$ things | Compositions of $n$ into $m$ parts |
+| $n$ labeled balls, $m$ unlabeled urns | Set partitions of $\{1, \ldots, n\}$ into $\leq m$ parts | $n$ pigeons into $m$ holes | Set partitions of $\{1, \ldots, n\}$ into $m$ parts |
+| $n$ unlabeled balls, $m$ unlabeled urns | Partitions of $n$ into $\leq m$ parts | $n$ pigeons into $m$ holes | Partitions of $n$ into $m$ parts |
 
 This table also appears in Section&nbsp;7.2.1.4 of [](/refs/taocp4a/) by [Donald E. Knuth](https://cs.stanford.edu/~knuth/) where The Twelvefold Way is briefly mentioned. The Twelvefold Way is originally treated in the book [](/refs/stanley97/) by [Richard P. Stanley](https://math.mit.edu/~rstan/).

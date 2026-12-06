@@ -63,7 +63,7 @@ $$
 \begin{aligned} s_r(n) - \frac{1}{1-r} &= \frac{e^{i \theta n}}{e^{i \theta}-1} = \frac{e^{i \theta n} (e^{-i \theta}+1)}{(e^{i \theta}-1)(e^{-i \theta}+1)} = \frac{e^{i \theta (n-1)} + e^{i \theta n}}{2i\sin \theta} \\ &= \frac{e^{i(\theta(2n-1)-\pi)/2}}{2\sin(\theta/2)} \end{aligned}
 $$
 
-(using $e^{i x} + e^{i y} = 2 \cos((x-y)/2) e^{i(x+y)/2}$ and $\sin \theta = 2\sin(\theta/2)\cos(\theta/2)$). So $s_r(n)$ does <em>not</em> converge to $1/(1-r)$ as $n \rightarrow \infty$. Indeed, we see that $s_r(n)$ follows a circle in the complex plane; a circle centered in $1/(1-r)$ with radius $1/(2\sin(\theta/2))$. And this is what I find interesting: $s_r(n)$ does not converge to any value,
+(using $e^{i x} + e^{i y} = 2 \cos((x-y)/2) e^{i(x+y)/2}$ and $\sin \theta = 2\sin(\theta/2)\cos(\theta/2)$). So $s_r(n)$ does *not* converge to $1/(1-r)$ as $n \rightarrow \infty$. Indeed, we see that $s_r(n)$ follows a circle in the complex plane; a circle centered in $1/(1-r)$ with radius $1/(2\sin(\theta/2))$. And this is what I find interesting: $s_r(n)$ does not converge to any value,
 
 $$
 \text{the series } s_r \text{ is divergent for } |r| \geq 1,

@@ -17,21 +17,21 @@ This post will present an overview of the implementation of [Kanooth Numbers](ht
 
 ### Low-level Functions
 
-The low-level functions are the building blocks for all number operations, heavily inspired by the [GNU MP low-level functions](https://gmplib.org/manual/Low_002dlevel-Functions.html). Each low-level function does one simple operation and operates on non-negative numbers. The numbers are represented by arrays where the radix corresponds to a memory word (typically the radix will be 2<sup>32</sup> or 2<sup>64</sup>), see [post on number representation](/posts/multiple-precision/number-representation/) (the most significant digit is not always non-zero, though). The functions make no memory allocations and it is the responsibility of the caller to make sure that, e.g., the result array is large enough.
+The low-level functions are the building blocks for all number operations, heavily inspired by the [GNU MP low-level functions](https://gmplib.org/manual/Low_002dlevel-Functions.html). Each low-level function does one simple operation and operates on non-negative numbers. The numbers are represented by arrays where the radix corresponds to a memory word (typically the radix will be $2^{32}$ or $2^{64}$), see [post on number representation](/posts/multiple-precision/number-representation/) (the most significant digit is not always non-zero, though). The functions make no memory allocations and it is the responsibility of the caller to make sure that, e.g., the result array is large enough.
 
 Some of the most important low-level functions are:
 
- * `add_1`. Add one digit to an <i>n</i>-digit number.
- * `add`. Add an <i>n</i>-digit number to an <i>m</i>-digit number.
- * `sub_1`. Subtract one digit from an <i>n</i>-digit number.
- * `sub`. Subtract an <i>m</i>-digit number from an <i>n</i>-digit number ($n \geq m$).
- * `mul_1`. Multiply an <i>n</i>-digit number by a single digit.
- * `mul`. Multiply an <i>n</i>-digit number by an <i>m</i>-digit number.
- * `quotrem_1`. Divide an <i>n</i>-digit number by a single digit, producing both an <i>n</i>-digit quotient and a single digit remainder.
- * `quotrem`. Divide an <i>n</i>-digit number by an <i>m</i>-digit number ($n \geq m \geq 2$), producing both a quotient and a remainder.
- * `lshift`. Multiply an <i>n</i>-digit number by a power of 2 (binary shift left).
- * `rshift`. Divide an <i>n</i>-digit number by a power of 2 (binary shift right).
- * `comp`. Compare two <i>n</i>-digit numbers.
+ * `add_1`. Add one digit to an $n$-digit number.
+ * `add`. Add an $n$-digit number to an $m$-digit number.
+ * `sub_1`. Subtract one digit from an $n$-digit number.
+ * `sub`. Subtract an $m$-digit number from an $n$-digit number ($n \geq m$).
+ * `mul_1`. Multiply an $n$-digit number by a single digit.
+ * `mul`. Multiply an $n$-digit number by an $m$-digit number.
+ * `quotrem_1`. Divide an $n$-digit number by a single digit, producing both an $n$-digit quotient and a single digit remainder.
+ * `quotrem`. Divide an $n$-digit number by an $m$-digit number ($n \geq m \geq 2$), producing both a quotient and a remainder.
+ * `lshift`. Multiply an $n$-digit number by a power of 2 (binary shift left).
+ * `rshift`. Divide an $n$-digit number by a power of 2 (binary shift right).
+ * `comp`. Compare two $n$-digit numbers.
 
 Many of these functions have several preconditions. A theoretical foundation behind most of these functions can be found among earlier posts:
 
