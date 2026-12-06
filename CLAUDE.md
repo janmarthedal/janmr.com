@@ -53,21 +53,31 @@ janmr.com/
 posts — both filenames are excluded from the build by `IGNORE_PATTERNS` in
 `src/run.ts` and never produce output.
 
-## Figures in Markdown
+## Markdown Conventions
 
-Posts write figures as a leaf directive, handled by `src/markdown-figure.ts`
-(generic directives syntax, one line):
+Leaf directives (generic directives syntax, one line each) are handled by
+`src/markdown-directives.ts`:
 
 ```markdown
 ::figure[Caption with *inline* Markdown and $math$]{src="/media/x.svg" alt="…"}
+::cover{ref=taocp2}
 ```
 
-A figure with a caption (the `[…]` part) is numbered "Figure N." in document
-order within the page; leave out `[…]` for an unnumbered figure. Other
-attributes: `href` (links the image), `.class` and `#id` (both on `<figure>`;
-`.w30` sizes the image). Equation numbers use KaTeX `\tag{n}` in display
-math. Figures with other content (iframes, web components, inline SVG) are
-still raw `<figure>` HTML.
+- `::figure`: a figure with a caption (the `[…]` part) is numbered "Figure N."
+  in document order within the page; leave out `[…]` for an unnumbered figure.
+  Other attributes: `href` (links the image), `.class` and `#id` (both on
+  `<figure>`; `.w30` sizes the image). Figures with other content (iframes,
+  web components, inline SVG) are still raw `<figure>` HTML.
+- `::cover`: the cover of a book in `content/refs/`, floated right and linked
+  to its reference page; the image is `/media/books/<ref>.jpg`.
+
+Links to reference pages are Markdown links ending in a slash. Leave the text
+empty to use the reference's title, `[](/refs/concrete/)`
+(`src/markdown-ref-links.ts`); write text only when it should differ from the
+title. Both kinds of link and `::cover` add the post to the reference page's
+backlinks; an unknown reference fails the build.
+
+Equation numbers use KaTeX `\tag{n}` in display math.
 
 ## Link Checking
 

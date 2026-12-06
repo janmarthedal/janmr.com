@@ -11,7 +11,7 @@ og:
     one of the seven Millennium Prize Problems.
 redirect: /blog/2010/01/book-review-prime-obsession/
 ---
-<div class="pull-right"><a href="/refs/derbyshire03"><img src="/media/books/derbyshire03.jpg" alt=""></a></div>
+::cover{ref=derbyshire03}
 
 [Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics](/refs/derbyshire03/) is a book about the [Riemann Hypothesis](https://en.wikipedia.org/wiki/Riemann_hypothesis), posed by [Bernhard Riemann](https://en.wikipedia.org/wiki/Bernhard_Riemann) in 1859. As the book title says, it is one of the greatest unsettled mathematical conjectures remaining today. It is among [David Hilbert](https://en.wikipedia.org/wiki/David_Hilbert)'s [list of twenty-three mathematical problems](https://en.wikipedia.org/wiki/Hilbert_problems) and one of the seven millennium problems presented by the [Clay Mathematics Institute](https://www.claymath.org).
 

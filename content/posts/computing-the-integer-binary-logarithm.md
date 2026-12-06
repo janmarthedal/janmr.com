@@ -104,7 +104,7 @@ unsigned floor_log2(uint32_t v) {
 
 This provides a nice trade-off between speed and memory use.
 
-<div class="pull-right"><a href="/refs/hackers-delight"><img src="/media/books/hackers-delight.jpg" alt=""></a></div>
+::cover{ref=hackers-delight}
 
 For further reading on the integer binary logarithm, and *many* other aspects related to the binary representation of numbers, I recommend [](/refs/taocp4a/), Section 7.1.3: Bitwise Tricks &amp; Techniques by [Donald E. Knuth](https://cs.stanford.edu/~knuth/) and [](/refs/hackers-delight/) by Henry S. Warren, Jr. See also these online [Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#IntegerLogObvious).
 

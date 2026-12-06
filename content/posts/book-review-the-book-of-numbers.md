@@ -11,7 +11,7 @@ og:
     wonderful tour of numbers from ancient notations to surreal numbers.
 redirect: /blog/2010/05/book-review-the-book-of-numbers/
 ---
-<div class="pull-right"><a href="/refs/conway-guy"><img src="/media/books/conway-guy.jpg" alt=""></a></div>
+::cover{ref=conway-guy}
 
 [](/refs/conway-guy/) is a wonderful book about, well, numbers. And lots of them. From ancient ways of writing numbers to [Gaussian integers](https://en.wikipedia.org/wiki/Gaussian_integer) to [surreal numbers](https://en.wikipedia.org/wiki/Surreal_number). The authors are some tough mathematicians, too. [John H. Conway](https://en.wikipedia.org/wiki/John_Horton_Conway) is Professor of Mathematics at [Princeton University](https://www.princeton.edu), an authority in game theory and group theory, and the inventor of the [Game of Life](https://en.wikipedia.org/wiki/Conway's_Game_of_Life) and [surreal numbers](https://en.wikipedia.org/wiki/Surreal_numbers). [Richard K. Guy](https://en.wikipedia.org/wiki/Richard_Guy) is professor emeritus of mathematics at the [University of Calgary](https://www.ucalgary.ca/) and has (co)authored several hundred publications on combinatorial game theory, number theory and graph theory.<span></span>
 

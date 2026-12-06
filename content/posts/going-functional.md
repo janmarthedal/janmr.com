@@ -47,9 +47,7 @@ list_max([Head|Rest], Result_so_far)
 list_max([Head|Rest], Result_so_far) -> list_max(Rest, Result_so_far).
 ```
 
-<div class="pull-right">
-  <a href="/refs/sicp"><img src="/media/books/sicp.jpg" alt=""></a>
-</div>
+::cover{ref=sicp}
 
 The guard here is the `when Head ...` part.
 

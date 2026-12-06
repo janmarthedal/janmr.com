@@ -17,7 +17,7 @@ import { PageType, type OpenGraph, type Page } from "./page";
 import { jsDateToISO } from "./date-to-iso";
 import { updatesHeatmap } from "./updates-heatmap";
 import { addPrismLean } from "./prism-lean";
-import { markdownFigure } from "./markdown-figure";
+import { markdownDirectives } from "./markdown-directives";
 import { markdownRefLinks, type RefLinksEnv } from "./markdown-ref-links";
 
 const SOURCE_DIR = "content";
@@ -136,7 +136,7 @@ env.addFilter("head", (array, n) => array.slice(0, n));
 env.addFilter("sourceLink", (path) => metadata.sourceBase + path);
 env.addFilter("updatesHeatmap", updatesHeatmap);
 
-const md = new MarkdownIt({ html: true, linkify: true }).use(markdownKaTeX).use(markdownFigure).use(markdownRefLinks).use(markdownPrism, {
+const md = new MarkdownIt({ html: true, linkify: true }).use(markdownKaTeX).use(markdownDirectives).use(markdownRefLinks).use(markdownPrism, {
     highlightInlineCode: false,
     plugins: [],
     init: addPrismLean,
@@ -390,8 +390,10 @@ function normalizeLocalLink(link: string): string {
 function decoratePosts(posts: Array<Page>, refMap: Map<string, Page>) {
     for (const post of posts) {
         const refUrls = new Set<string>();
-        for (const match of post.content.matchAll(/\[.*?\]\((\/refs\/.*?)\)/gs)) {
-            const refUrl = normalizeLocalLink(match[1]);
+        const links = Array.from(post.content.matchAll(/\[.*?\]\((\/refs\/.*?)\)/gs), (m) => m[1]);
+        const covers = Array.from(post.content.matchAll(/^::cover\{ref="?([\w.-]+)"?\}/gm), (m) => `/refs/${m[1]}/`);
+        for (const link of [...links, ...covers]) {
+            const refUrl = normalizeLocalLink(link);
             if (!refUrls.has(refUrl)) {
                 const refPage = refMap.get(refUrl);
                 if (!refPage) {
