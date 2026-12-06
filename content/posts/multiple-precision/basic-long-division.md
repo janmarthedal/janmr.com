@@ -18,7 +18,7 @@ The method presented here is based on *The Classical Algorithms*, Section&nbsp;4
 of [](/refs/taocp2/),
 by [Donald E. Knuth](https://cs.stanford.edu/~knuth/).
 The material is quite theory-heavy and if you are just looking for the main algorithm,
-you can skip to the bottom and [Algorithm&nbsp;L](#algorithm-L).
+you can skip to the bottom and Algorithm&nbsp;L.
 
 We represent the numbers using radix $b \geq 2$ and set
 
@@ -177,7 +177,7 @@ We now have the following procedure for computing $\hat{q}$, a very close estima
 
 We can now combine Algorithm G with the just obtained knowledge of approximating the quotient in the following algorithm for long division:
 
-<span id="algorithm-L"></span>**Algorithm L**. Given $u = (u_{m-1} \ldots u_1 u_0)_b$, $u_{m-1} \neq 0$ and $v = (v_{n-1} \ldots v_1 v_0)_b$, $v_{n-1} \neq 0$, with $m \geq n > 1$, this algorithm computes the quotient $q = (q_{m-n} \ldots q_1 q_0)_b = \lfloor u/v \rfloor$ (we may have $q_{m-n} = 0$ in which case $q_{m-n-1} \neq 0$ if $m > n$) and the remainder $r$ such that $u = q v + r$, $0 \leq r < v$.
+**Algorithm L**. Given $u = (u_{m-1} \ldots u_1 u_0)_b$, $u_{m-1} \neq 0$ and $v = (v_{n-1} \ldots v_1 v_0)_b$, $v_{n-1} \neq 0$, with $m \geq n > 1$, this algorithm computes the quotient $q = (q_{m-n} \ldots q_1 q_0)_b = \lfloor u/v \rfloor$ (we may have $q_{m-n} = 0$ in which case $q_{m-n-1} \neq 0$ if $m > n$) and the remainder $r$ such that $u = q v + r$, $0 \leq r < v$.
 
 *   **L1**. Set $v \leftarrow d \cdot v$ such that $v_{n-1} \geq \lfloor b/2 \rfloor$ (letting $d$ be a power of two is usually the best choice). Similarly, set $(u_m \ldots u_1 u_0)_b \leftarrow d \cdot u$ (ensure $u$ gets $n+1$ digits, setting $u_m=0$ if necessary).
 *   **L2**. Set $k \leftarrow m - n$.

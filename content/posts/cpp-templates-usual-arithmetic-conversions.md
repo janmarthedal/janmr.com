@@ -15,8 +15,6 @@ redirect: /blog/2010/08/cpp-templates-usual-arithmetic-conversions/
 
 If you add a `short int` and a `char` in C++, what is the resulting type? What if you subtract a `long int` from an `unsigned int`? The answers actually depend on the compiler and the target architecture (`int` or `unsigned` in the first case and `long int` or `unsigned long int` in the second). This article lists the rules from the current C++ standard and gives an example of how the type can be resolved at compile time using templates.
 
-<span></span>
-
 ### Introduction
 
 Let me first note that I will be referring to the current C++ standard from 1998 (with a minor revision in 2003). This standard is described in [](/refs/stroustrup/) by [Bjarne Stroustrup](https://www.stroustrup.com). ~~It can also be found online.~~
