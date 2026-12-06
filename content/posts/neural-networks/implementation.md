@@ -54,7 +54,7 @@ else:
 
 Here, $dZ$ will be from the previous iteration (and, therefore, from layer $l+1$).
 (Note that `self.layers[l]` corresponds to layer $l+1$, since the `self.layers` array
-is shifted by one&mdash;layer 0 is not needed in the array).
+is shifted by one—layer 0 is not needed in the array).
 
 The $dZ$ matrix is updated as
 

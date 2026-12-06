@@ -20,7 +20,7 @@ I recently studied a system of linear [ODE](https://en.wikipedia.org/wiki/Ordina
 4. $k_2 = k_3$, $k_1 \neq k_2$
 5. $k_1 \neq k_2$, $k_1 \neq k_3$, $k_2 \neq k_3$
 
-We can quickly go through small values of $n$ and we get (starting with $n=0$): 1, 1, 2, 5, 15, &#8230;. How do we obtain a general formula? Observe first that the number of possibilities corresponds to the number of equivalence relations in a set of $n$ elements. We can then list the equivalence classes for each possible equivalence relation. For the example $n=3$ we get, corresponding to the list above:
+We can quickly go through small values of $n$ and we get (starting with $n=0$): 1, 1, 2, 5, 15, …. How do we obtain a general formula? Observe first that the number of possibilities corresponds to the number of equivalence relations in a set of $n$ elements. We can then list the equivalence classes for each possible equivalence relation. For the example $n=3$ we get, corresponding to the list above:
 
 1. $\{\{k_1,k_2,k_3\}\}$
 2. $\{\{k_1,k_2\}, \{k_3\}\}$

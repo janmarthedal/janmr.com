@@ -57,11 +57,11 @@ Let us turn to general bitwise operators. Consider a function that maps two bits
 | 14  | $\overline{x \mathbin{\&} y}$   | $1$      | $1$      | $1$      | $0$      |
 | 15  | $1$                             | $1$      | $1$      | $1$      | $1$      |
 
-The first column of the table enumerates the functions from 0 to 15 (such that the binary representation of each number corresponds to the outputs). We see that exactly the functions 0&ndash;7 map $(0,0)$ to $0$, meaning that only these functions will map two non-negative integers to a non-negative integer.
+The first column of the table enumerates the functions from 0 to 15 (such that the binary representation of each number corresponds to the outputs). We see that exactly the functions 0–7 map $(0,0)$ to $0$, meaning that only these functions will map two non-negative integers to a non-negative integer.
 
 The second column shows expressions for the functions using the well-known operators *bitwise and*, $x \mathbin{\&} y$, *bitwise or (inclusive or)*, $x \mathbin{|} y$, *bitwise xor (exclusive or)*, $x \oplus y$, and *bitwise not*, $\overline{x}$. The table simultaneously define these operators.
 
-We can now formulate the goal of this article: Using only the bitwise operators that map non-negative integers to non-negative integers, together with usual integer arithmetic, how can we implement all 16 functions? The approach is quite simple: Use *bitwise not* to transform any negative integer into a non-negative integer, apply one of the functions 0&ndash;7, and then possibly apply *bitwise not* again to obtain the result.
+We can now formulate the goal of this article: Using only the bitwise operators that map non-negative integers to non-negative integers, together with usual integer arithmetic, how can we implement all 16 functions? The approach is quite simple: Use *bitwise not* to transform any negative integer into a non-negative integer, apply one of the functions 0–7, and then possibly apply *bitwise not* again to obtain the result.
 
 Before proceeding, we need some fundamental identities. First, symmetry:
 
@@ -83,7 +83,7 @@ $$
 
 All of these are easily proved since they (by definition) operate *bitwise*. This means that you only have to consider one-bit numbers, which means only four different cases to check.
 
-The only non-trivial operators among the functions 0&ndash;7 are $x \mathbin{\&} y$, $x \mathbin{|} y$, $x \oplus y$, and $x \mathbin{\&} \overline{y}$. We will use the notation $x \mathbin{\overline{\&}} y = x \mathbin{\&} \overline{y}$. Note how $\mathbin{\overline{\&}}$ is *not* symmetric. The only non-trivial operators among the functions 8&ndash;15 are $\overline{x \mathbin{\&} y}$, $\overline{x \mathbin{|} y}$, $x \mathbin{|} \overline{y}$, and $\overline{x \oplus y}$. Considering these eight cases, along with whether $x$ and $y$ are negative or not, we get the following table:
+The only non-trivial operators among the functions 0–7 are $x \mathbin{\&} y$, $x \mathbin{|} y$, $x \oplus y$, and $x \mathbin{\&} \overline{y}$. We will use the notation $x \mathbin{\overline{\&}} y = x \mathbin{\&} \overline{y}$. Note how $\mathbin{\overline{\&}}$ is *not* symmetric. The only non-trivial operators among the functions 8–15 are $\overline{x \mathbin{\&} y}$, $\overline{x \mathbin{|} y}$, $x \mathbin{|} \overline{y}$, and $\overline{x \oplus y}$. Considering these eight cases, along with whether $x$ and $y$ are negative or not, we get the following table:
 
 |     | $x \geq 0, y \geq 0$ | $x \geq 0, y < 0$ | $x < 0, y \geq 0$ | $x < 0, y < 0$ |
 | --- | ---------------------- | ------------------- | ------------------- | ---------------- |
@@ -106,4 +106,4 @@ This way, the bitwise and-operation is being applied to non-negative numbers and
 
 We can now, with assistance from the table above, apply any of the 16 binary bitwise operators to *any* pair of integers, without restricting ourselves to working with a fixed number of bits.
 
-For further reading related to the binary representation of numbers, I recommend [](/refs/taocp4a/), Section 7.1.3: Bitwise Tricks &amp; Techniques by [Donald E. Knuth](https://cs.stanford.edu/~knuth/) and [](/refs/hackers-delight/) by Henry S. Warren, Jr.
+For further reading related to the binary representation of numbers, I recommend [](/refs/taocp4a/), Section 7.1.3: Bitwise Tricks & Techniques by [Donald E. Knuth](https://cs.stanford.edu/~knuth/) and [](/refs/hackers-delight/) by Henry S. Warren, Jr.

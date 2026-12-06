@@ -18,7 +18,7 @@ $$
 a_0 + \displaystyle\frac{1}{a_1 + \displaystyle\frac{1}{\ddots + \displaystyle\frac{1}{a_{n-1} + \displaystyle\frac{1}{a_n}}}}
 $$
 
-where the $a_k$'s are real numbers called the partial quotients. Continued fractions can be greatly [generalized](https://en.wikipedia.org/wiki/Generalized_continued_fraction), where both the &#8220;numerators&#8221; (here all equal to one) and the partial quotients can be more general mathematical objects. Most common, however, are *regular continued fractions* where $a_0$ is an integer and $a_1, \ldots, a_n$ are positive integers. For easier notation we introduce
+where the $a_k$'s are real numbers called the partial quotients. Continued fractions can be greatly [generalized](https://en.wikipedia.org/wiki/Generalized_continued_fraction), where both the “numerators” (here all equal to one) and the partial quotients can be more general mathematical objects. Most common, however, are *regular continued fractions* where $a_0$ is an integer and $a_1, \ldots, a_n$ are positive integers. For easier notation we introduce
 
 $$
 /\!/a_1, a_2, \ldots, a_n/\!/ = \displaystyle\frac{1}{a_1 + \displaystyle\frac{1}{\ddots + \displaystyle\frac{1}{a_{n-1} + \displaystyle\frac{1}{a_n}}}}

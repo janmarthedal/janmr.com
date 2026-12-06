@@ -17,7 +17,7 @@ I found a recent [question](https://math.stackexchange.com/questions/432250/how-
 
 > How does one easily calculate $\sum\limits_{n=1}^\infty\frac{\mathrm{pop}(n)}{n(n+1)}$ ?
 
-Here $\mathrm{pop}(n)$ denotes the &#8220;population count&#8221; or &#8220;sideways sum&#8221;, which is the number of 1s in the binary representation of $n$ ([A000120](https://oeis.org/A000120)).
+Here $\mathrm{pop}(n)$ denotes the “population count” or “sideways sum”, which is the number of 1s in the binary representation of $n$ ([A000120](https://oeis.org/A000120)).
 
 The user [achille hui](https://math.stackexchange.com/users/59379/achille-hui) provided a [very nice answer](https://math.stackexchange.com/a/432336/2043) which I would like to describe in some detail here. First, he introduces the function
 

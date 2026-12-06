@@ -33,13 +33,13 @@ which the book refers to as the Golden Key. Proving the Riemann Hypothesis could
 
 It could be called a popular math book, meaning that it is a narrative and the math is not too advanced. The subject of the Riemann Hypothesis is obviously very advanced, since no one has been able to tackle this problem for more than 250 years. So the author undertook a big task when writing this book, and he did a good job. But it also means, of course, that many mathematical aspects are left unexplained. Especially towards the end of the book. But it had to be so, given the book's objective.
 
-The even-numbered chapters attempt to build the mathematical foundatation necessary to understand the rest of the book. Topics such as infinite series, convergence, prime numbers and complex functions are treated. The author claims that the book is aimed towards readers who &#8220;finished high school math satisfactorily and perhaps went on to a couple of college courses&#8221;. This is probably true. The odd-numbered chapters contain historical and biographical background material.
+The even-numbered chapters attempt to build the mathematical foundatation necessary to understand the rest of the book. Topics such as infinite series, convergence, prime numbers and complex functions are treated. The author claims that the book is aimed towards readers who “finished high school math satisfactorily and perhaps went on to a couple of college courses”. This is probably true. The odd-numbered chapters contain historical and biographical background material.
 
 This is a good book. While describing the history and mathematics of the Riemann Hypothesis, the author manages to make to story interesting from beginning to end. The break-throughs, the set-backs, the key persons, the seemingly random events that suddenly made this unsolved problem interesting again.
 
 I would recommend it to anyone interested in mathematics and who has some basic mathematical knowledge.
 
-> *If I were to awaken after having slept for a thousand years, my first question would be: Has the Riemann hypothesis been proven?* &#8212; David Hilbert (Quoted in [Mathematical Mysteries: The Beauty and Magic of Numbers](https://en.wikipedia.org/wiki/Special:BookSources/0306454041))
+> *If I were to awaken after having slept for a thousand years, my first question would be: Has the Riemann hypothesis been proven?* — David Hilbert (Quoted in [Mathematical Mysteries: The Beauty and Magic of Numbers](https://en.wikipedia.org/wiki/Special:BookSources/0306454041))
 
 Book facts:
 

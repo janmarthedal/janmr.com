@@ -62,7 +62,7 @@ $$
 1 \leq u_1 < u_2 < u_3 < \cdots < u_n \leq m.
 $$
 
-This will come in handy when we turn to Case 2, where we allow any number of balls in each urn&#8212;but we still do not distinguish exchanging two balls between two urns. Using the notation just introduced we are thus interested in the number tuples $(u_1, u_2, \ldots, u_n)$ that fulfill
+This will come in handy when we turn to Case 2, where we allow any number of balls in each urn—but we still do not distinguish exchanging two balls between two urns. Using the notation just introduced we are thus interested in the number tuples $(u_1, u_2, \ldots, u_n)$ that fulfill
 
 $$
 1 \leq u_1 \leq u_2 \leq u_3 \leq \cdots \leq u_n \leq m
@@ -82,7 +82,7 @@ $$
 
 ### Set Partitions (3, 9, 11)
 
-Let us first consider Case 11 where the $n$ balls are labeled, the $m$ urns are unlabeled, and each urn must contain at least one ball. We first observe that the number of arrangements for this case is equivalent to splitting the set {1, 2, &#8230;, $n$} into $m$ disjoint subsets whose union is the whole set. This is called the number of *(set) partitions of* {1, 2, &#8230;, $n$} *into m parts*,
+Let us first consider Case 11 where the $n$ balls are labeled, the $m$ urns are unlabeled, and each urn must contain at least one ball. We first observe that the number of arrangements for this case is equivalent to splitting the set {1, 2, …, $n$} into $m$ disjoint subsets whose union is the whole set. This is called the number of *(set) partitions of* {1, 2, …, $n$} *into m parts*,
 
 $$
 C_{11}(m,n) = \left\{ {n \atop m} \right\}, \quad n \geq m \geq 1.
@@ -100,7 +100,7 @@ $$
 \left\{ {0 \atop 0} \right\} = 1 \quad \text{and} \quad \left\{ {n \atop 0} \right\} = 0, \quad n \geq 1.
 $$
 
-Imagine now that we want to list the $\left\{ {n \atop m} \right\}$ set partitions of {1, 2, &#8230;, $n$} into $m$ parts, $n > m > 1$, using an inductive/recursive approach. First we list the arrangements that contain the one-element set $\{n\}$ as one of the parts. This can be done by listing the $\left\{ {n-1 \atop m-1} \right\}$ set partitions of {1, 2, &#8230;, $n-1$} into $m-1$ parts and simply adding $\{n\}$ to each arrangement. We then list the $\left\{ {n-1 \atop m} \right\}$ set partitions of {1, 2, &#8230;, $n-1$} into $m$ parts. For each of these arrangements, we can add the element $n$ to *each* of the $m$ parts. We thereby list all the arrangements where the part containing the element $n$ contains at least one other element. Together with the border cases above, we now have the recursive definition
+Imagine now that we want to list the $\left\{ {n \atop m} \right\}$ set partitions of {1, 2, …, $n$} into $m$ parts, $n > m > 1$, using an inductive/recursive approach. First we list the arrangements that contain the one-element set $\{n\}$ as one of the parts. This can be done by listing the $\left\{ {n-1 \atop m-1} \right\}$ set partitions of {1, 2, …, $n-1$} into $m-1$ parts and simply adding $\{n\}$ to each arrangement. We then list the $\left\{ {n-1 \atop m} \right\}$ set partitions of {1, 2, …, $n-1$} into $m$ parts. For each of these arrangements, we can add the element $n$ to *each* of the $m$ parts. We thereby list all the arrangements where the part containing the element $n$ contains at least one other element. Together with the border cases above, we now have the recursive definition
 
 $$
 \left\{ {n \atop m} \right\} = \left\{ {n-1 \atop m-1} \right\} + m \left\{ {n-1 \atop m} \right\}, \quad n > m > 1.
@@ -112,7 +112,7 @@ $$
 C_9(m,n) = m! \left\{ {n \atop m} \right\}, \quad n \geq m \geq 1.
 $$
 
-We now go to Case 3 where the balls are labeled and the urns are unlabeled, like Case 11, but where any number of urns may be empty. So we can simply use the counting of Case 11 and add the results of using exactly 1, 2, &#8230;, $m$ urns,
+We now go to Case 3 where the balls are labeled and the urns are unlabeled, like Case 11, but where any number of urns may be empty. So we can simply use the counting of Case 11 and add the results of using exactly 1, 2, …, $m$ urns,
 
 $$
 C_3(m,n) = \sum_{k=1}^m \left\{ {n \atop k} \right\}.

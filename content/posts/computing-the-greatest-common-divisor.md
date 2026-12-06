@@ -47,7 +47,7 @@ Properties 5 and 6 follow from this equality.
 
 ### Euclid's Algorithm
 
-Euclid's algorithm appeared in [Euclid](https://en.wikipedia.org/wiki/Euclid)&#8216;s [](/refs/elements/)
+Euclid's algorithm appeared in [Euclid](https://en.wikipedia.org/wiki/Euclid)'s [](/refs/elements/)
 ([Proposition&nbsp;1](http://aleph0.clarku.edu/~djoyce/java/elements/bookVII/propVII1.html) and
 [Proposition&nbsp;2](http://aleph0.clarku.edu/~djoyce/java/elements/bookVII/propVII2.html)) around 300 BC, but was probably known before this.
 
@@ -80,7 +80,7 @@ $$
 
 which in turn means that the value of $u$ at least halves every time `u %= v` is executed. Of course, a similar statement holds for `v %= u`. This shows that Euclid's algorithm computes a remainder (roughly) at most $\log_2 u + \log_2 v$ times. For a thorough analysis see Section&nbsp;4.5.3 of [](/refs/taocp2/), by [Donald E. Knuth](https://cs.stanford.edu/~knuth/).
 
-Two interesting things about Euclid's algorithm should be noted. First, the analysis of Euclid's algorithm is intimately tied to [continued fractions](https://en.wikipedia.org/wiki/Continued_fraction) (*update 2009-11-10:* See also [Continued Fractions and Continuants](/posts/continued-fractions-and-continuants)/). Second, the input numbers that make the algorithm perform the most remainder-computations are two consecutive [Fibonacci](https://en.wikipedia.org/wiki/Fibonacci_number) numbers&#8212;supposedly the first practical application of the Fibonacci sequence.
+Two interesting things about Euclid's algorithm should be noted. First, the analysis of Euclid's algorithm is intimately tied to [continued fractions](https://en.wikipedia.org/wiki/Continued_fraction) (*update 2009-11-10:* See also [Continued Fractions and Continuants](/posts/continued-fractions-and-continuants)/). Second, the input numbers that make the algorithm perform the most remainder-computations are two consecutive [Fibonacci](https://en.wikipedia.org/wiki/Fibonacci_number) numbers—supposedly the first practical application of the Fibonacci sequence.
 
 ### Stein's Algorithm
 
@@ -185,7 +185,7 @@ The same test method and data files as the Kanooth Numbers test were used, and G
 
 Although this article is by no means a Kanooth Numbers versus GMP face-off, a comparison can rightly be made. The exact same input data and equivalent algorithms were used. For Euclid's algorithm, the GMP algorithm was consistently 4.5-5.0 times faster. The same was the case for Stein's algorithm, although the running times approached each other as the bit size of the input numbers went down.
 
-One more algorithm was tested, by the way, and that was GMP's own gcd algorithm. The results were not shown in the figure, however, because they were (as good as) identical to the results of the Stein algorithm. According to the [GMP manual](https://gmplib.org/manual/Binary-GCD.html), the binary Stein's algorithm is in fact used. For large input numbers, however, GMP's own gcd function apparently switches to another method. The same page also states that the *&#8220;binary algorithm has so far been found to be faster than the Euclidean algorithm everywhere.&#8221;* Well, not everywhere.
+One more algorithm was tested, by the way, and that was GMP's own gcd algorithm. The results were not shown in the figure, however, because they were (as good as) identical to the results of the Stein algorithm. According to the [GMP manual](https://gmplib.org/manual/Binary-GCD.html), the binary Stein's algorithm is in fact used. For large input numbers, however, GMP's own gcd function apparently switches to another method. The same page also states that the *“binary algorithm has so far been found to be faster than the Euclidean algorithm everywhere.”* Well, not everywhere.
 
 ### Conclusion
 

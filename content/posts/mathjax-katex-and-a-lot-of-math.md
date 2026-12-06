@@ -18,7 +18,7 @@ From the beginning I have used [MathJax](https://www.mathjax.org) to display the
 > The HTML-CSS output is highly browser and client dependent. From basic things like installed fonts to tricky things
 > like hacks around browser and OS bugs, MathJax does a lot of work to guarantee identical display across all browsers.
 > So in a very real sense, you cannot store the HTML-CSS output -- as soon as it gets somewhat complex, it will not
-> render well across browsers.&nbsp;&nbsp;&nbsp;&#8213;[Peter Krautzberger](https://groups.google.com/d/msg/mathjax-users/O--eKm9elRU/zNZx24gnI3gJ), MathJax manager
+> render well across browsers.&nbsp;&nbsp;&nbsp;―[Peter Krautzberger](https://groups.google.com/d/msg/mathjax-users/O--eKm9elRU/zNZx24gnI3gJ), MathJax manager
 
 I have been quite pleased with MathJax, and I still am. There is one caveat, though: It can be a bit slow. This need for on-the-fly processing comes at a cost. Every time a page loads in someone's browser, everything has to be typeset from scratch. Often, this is not a problem. By the time the page has loaded and your eyes has found the opening paragraph, MathJax is done. But sometimes the page is very math-heavy and MathJax has to work hard for so long that it becomes annoying.
 
@@ -30,7 +30,7 @@ The KaTeX conversion failed in about 10% of time, though, because LaTeX commands
 
 I was quite pleased with this hybrid solution and the increase in speed was clearly noticable. But how much faster? Was it possible to quantify the increase in speed?
 
-An experiment was set up where my browser would run through all the blog's posts in succession. By listening to [MathJax's `End` signal](http://docs.mathjax.org/en/v2.4-latest/startup.html), the next post would be loaded as soon as MathJax had finished typesetting the current page. For comparison, a similar experiment was performed, but this time *without* loading the MathJax library (the next page would now load as soon as the browser triggered the [onload event](https://developer.mozilla.org/en-US/docs/Web/API/Window/load_event)). This way, the same pages and resources would be loaded&mdash;with the exception of MathJax, of course.
+An experiment was set up where my browser would run through all the blog's posts in succession. By listening to [MathJax's `End` signal](http://docs.mathjax.org/en/v2.4-latest/startup.html), the next post would be loaded as soon as MathJax had finished typesetting the current page. For comparison, a similar experiment was performed, but this time *without* loading the MathJax library (the next page would now load as soon as the browser triggered the [onload event](https://developer.mozilla.org/en-US/docs/Web/API/Window/load_event)). This way, the same pages and resources would be loaded—with the exception of MathJax, of course.
 
 First, I timed running through all the posts using just MathJax and no KaTeX. The results can be summarized as follows:
 

@@ -65,7 +65,7 @@ r &= u^{(0)} = u^{(1)} - q_0 b^0 v = u^{(2)} - q_1 b^1 v - q_0 b^0 v = \ldots \\
 \end{aligned}
 $$
 
-Now for some practical aspects. Note first that all of the $u^{(k)}$ variables can in fact be represented by a single variable and simply overwrite its digits along the way&mdash;thus ending up with the remainder. Note also that any of the remainder's digits may be zero.
+Now for some practical aspects. Note first that all of the $u^{(k)}$ variables can in fact be represented by a single variable and simply overwrite its digits along the way—thus ending up with the remainder. Note also that any of the remainder's digits may be zero.
 
 Finally, how do we compute the quotient in step&nbsp;**G3**? That is in fact the central part of the division algorithm and is the subject of the rest of this article.
 

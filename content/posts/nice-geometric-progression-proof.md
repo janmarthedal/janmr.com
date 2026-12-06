@@ -38,7 +38,7 @@ $$
 
 Quite elegant, I think.
 
-The figure also shows that the sum converges for all $0 < r < 1$ since the proof described above can be carried out whenever BC crosses AC the "right" way. Note, however, that the sum does not converge *only* for these values of $r$ &ndash; in fact, it converges whenever $|r| < 1$ for complex $r$ (easily seen by considering the first $N$ terms of the sum and then letting $N \rightarrow \infty$).
+The figure also shows that the sum converges for all $0 < r < 1$ since the proof described above can be carried out whenever BC crosses AC the "right" way. Note, however, that the sum does not converge *only* for these values of $r$ – in fact, it converges whenever $|r| < 1$ for complex $r$ (easily seen by considering the first $N$ terms of the sum and then letting $N \rightarrow \infty$).
 
 (I don't know who to attribute this proof to, unfortunately. I saw it in a magazine for elementary school teachers.)
 
