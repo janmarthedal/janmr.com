@@ -1,5 +1,5 @@
 import assert from "assert";
-import { mkdirSync, appendFileSync, readFileSync, writeFileSync } from "fs";
+import { mkdirSync, readFileSync, writeFileSync } from "fs";
 import { basename, dirname, extname, join, relative } from "path";
 import { globIterateSync } from "glob";
 import { load as yamlLoad } from "js-yaml";
@@ -30,14 +30,14 @@ const COPY_PATTERNS = [
     "icon.svg",
     "icon-*.png",
     "apple-touch-icon.png",
-    "_redirects",
 ];
 const CSS_INPUT = ["css/normalize.css", "css/styles.less"];
 const CSS_OUTPUT = "css/styles.css";
 const SOURCE_PATTERN = "**/*";
 const SITE_DIR = "_site";
-const REDIRECT_FILE = join(SITE_DIR, "_redirects");
-const IGNORE_PATTERNS = [...COPY_PATTERNS, "**/CLAUDE.md", "**/SPEC.md"];
+// Static redirects in content/_redirects are combined with the generated ones
+const REDIRECT_FILE = "_redirects";
+const IGNORE_PATTERNS = [...COPY_PATTERNS, REDIRECT_FILE, "**/CLAUDE.md", "**/SPEC.md"];
 const LAYOUT_DIR = "layouts";
 const INCLUDE_DRAFTS = process.argv.includes("--drafts");
 const KATEX_LINK = '<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css">';
@@ -146,11 +146,6 @@ function writeFile(filename: string, contents: string | Buffer) {
     const path = join(SITE_DIR, filename);
     mkdirSync(dirname(path), { recursive: true });
     writeFileSync(path, contents);
-}
-
-function appendRedirect(src: string, dst: string) {
-    const line = `${src}\t${dst}\n`;
-    appendFileSync(REDIRECT_FILE, line);
 }
 
 function minifyCss(cssPages: Array<Page>, url: string): Page {
@@ -360,7 +355,10 @@ function writePages(pages: Array<Page>) {
     }
 }
 
-function addRedirects(pages: Array<Page>) {
+// Written in one go, so builds running at the same time (e.g. the watcher
+// and a manual make) cannot interleave their lines.
+function writeRedirects(pages: Array<Page>) {
+    const lines: Array<string> = [];
     for (const page of pages) {
         if (page.data.redirect) {
             const src = page.data.redirect as string;
@@ -368,12 +366,14 @@ function addRedirects(pages: Array<Page>) {
             if (dst.endsWith("/index.html")) {
                 dst = dst.slice(0, -10);
             }
-            appendRedirect(src, dst);
+            lines.push(`${src}\t${dst}\n`);
             if (src.endsWith("/")) {
-                appendRedirect(`${src}index.html`, dst);
+                lines.push(`${src}index.html\t${dst}\n`);
             }
         }
     }
+    const staticRedirects = readFileSync(join(SOURCE_DIR, REDIRECT_FILE), "utf8");
+    writeFile(REDIRECT_FILE, staticRedirects + lines.join(""));
 }
 
 function normalizeLocalLink(link: string): string {
@@ -516,7 +516,7 @@ async function run() {
     renderPages(publishPages);
     postProcessPages(publishPages);
     writePages(publishPages);
-    addRedirects(publishPages);
+    writeRedirects(publishPages);
 }
 
 run().then(() => {
