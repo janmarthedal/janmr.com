@@ -22,10 +22,7 @@ is the number of points.
 We will furthermore require that not all $x_i$ are equal to zero or,
 equivalently, that $\sum_{i=1}^n x_i^2 > 0$.
 
-<figure>
-  <img src="/media/simple-linreg/no-intercept-points.svg" class="img-responsive" alt="A set of points in the plane">
-  <figcaption><strong>Figure 1.</strong> A set of points in the plane.</figcaption>
-</figure>
+::figure[A set of points in the plane.]{src="/media/simple-linreg/no-intercept-points.svg" alt="A set of points in the plane"}
 
 Again, we will look for a [least squares](https://en.wikipedia.org/wiki/Least_squares) definition of *best*.
 So we seek a line $y = a x$ that minimizes the following error function:
@@ -60,7 +57,4 @@ $$
 Note how this is the exact same slope as the case where the
 [center of mass was at the origin](/posts/origin-centered-simple-linear-regression/).
 
-<figure>
-  <img src="/media/simple-linreg/no-intercept-line.svg" class="img-responsive" alt="The line that best fits a set of points when the line must pass through the origin">
-  <figcaption><strong>Figure 2.</strong> The line that best fits a set of points when the line must pass through the origin.</figcaption>
-</figure>
+::figure[The line that best fits a set of points when the line must pass through the origin.]{src="/media/simple-linreg/no-intercept-line.svg" alt="The line that best fits a set of points when the line must pass through the origin"}

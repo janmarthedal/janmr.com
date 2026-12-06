@@ -27,10 +27,7 @@ $$
 
 where $\text{p}$, $\text{q}$, $\text{v}$, and $\text{w}$ are vectors. We assume that both $\text{v}$ and $\text{w}$ are non-null. See Figure&nbsp;1.
 
-<figure>
-  <img src="/media/lines.svg" class="img-responsive" alt="Line-line intersection">
-  <figcaption><strong>Figure 1.</strong> Line-line intersection</figcaption>
-</figure>
+::figure[Line-line intersection]{src="/media/lines.svg" alt="Line-line intersection"}
 
 We look for values of $s$ and $t$ such that
 

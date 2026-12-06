@@ -55,19 +55,13 @@ and we seek an efficient way to compute $D$ from $U$.
 One way to do this is to see that $D$ can come from $U$ by sweeping through the grid and applying a
 [five-point stencil](https://en.wikipedia.org/wiki/Five-point_stencil#In_two_dimensions) to each point:
 
-<figure>
-  <img src="/media/wave-eqn/stencil4.svg" class="img-responsive" alt="A five-point stencil that describes the finite difference approximation">
-  <figcaption><strong>Figure 1.</strong> A five-point stencil that describes the finite difference approximation (ignoring the 1/h&sup2; factor)</figcaption>
-</figure>
+::figure[A five-point stencil that describes the finite difference approximation (ignoring the $1/h^2$ factor)]{src="/media/wave-eqn/stencil4.svg" alt="A five-point stencil that describes the finite difference approximation"}
 
 But how to do this efficiently using matrix operations?
 We definitely want to avoid looping over the grid ourselves.
 Instead, we can split the five-point stencil into two parts, one horizontal and one vertical:
 
-<figure>
-  <img src="/media/wave-eqn/stencil-2p2.svg" class="img-responsive" alt="Splitting the five-point stencil into a sum of a vertical and a horizontal three-point stencil">
-  <figcaption><strong>Figure 2.</strong> Splitting the five-point stencil into a sum of a vertical and a horizontal three-point stencil</figcaption>
-</figure>
+::figure[Splitting the five-point stencil into a sum of a vertical and a horizontal three-point stencil]{src="/media/wave-eqn/stencil-2p2.svg" alt="Splitting the five-point stencil into a sum of a vertical and a horizontal three-point stencil"}
 
 This shows that we can compute $D$ from $U$ as
 

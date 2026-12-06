@@ -98,10 +98,7 @@ U = 20 * np.exp(-R**2) * np.cos(4 * R) * X * (1 - X) * Y * (1 - Y)
 
 This expression for $U$ is chosen to have a nice, non-trivial shape and to satisfy the boundary conditions:
 
-<figure>
-  <img src="/media/wave-eqn/wave001.png" class="img-responsive" alt="Initial condition for U at t=0">
-  <figcaption><strong>Figure 1.</strong> Initial condition for U at t=0.</figcaption>
-</figure>
+::figure[Initial condition for U at t=0.]{src="/media/wave-eqn/wave001.png" alt="Initial condition for U at t=0"}
 
 We now set up the Laplace matrix $L$ and its 2D version $D$:
 

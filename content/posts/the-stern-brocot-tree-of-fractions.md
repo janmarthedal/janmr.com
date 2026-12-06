@@ -72,10 +72,7 @@ This process is easily generalized:
 
 So the root of the Stern-Brocot tree is $f(I)=\frac{1}{1}$ with $T(L)$ and $T(R)$ as left and right subtree, respectively. $T(L)$ has root $f(L)=\frac{1}{2}$, left subtree $T(L^2)$ and right subtree $T(L R)$. $T(R)$ has root $f(R)=\frac{2}{1}$, left subtree $T(R L)$ and right subtree $T(R^2)$. And so on. The top of the tree can be seen in Figure&nbsp;1.
 
-<figure>
-  <img src="/media/stern-brocot.svg" alt="The Stern-Brocot tree" class="img-responsive">
-  <figcaption><strong>Figure 1.</strong> The Stern-Brocot tree.</figcaption>
-</figure>
+::figure[The Stern-Brocot tree.]{src="/media/stern-brocot.svg" alt="The Stern-Brocot tree"}
 
 Consider any subtree $T(M)$ of the Stern-Brocot tree with root $f(M)$. Note that it follows from the definitions that every node in the left subtree $T(M L)$ is strictly less than $f(M)$ and that every node in the right subtree $T(M R)$ is strictly greater than $f(M)$. Thus, *the Stern-Brocot tree is a [binary search tree](https://en.wikipedia.org/wiki/Binary_search_tree)*, although an infinite one.
 

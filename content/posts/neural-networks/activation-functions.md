@@ -83,10 +83,7 @@ g'_\sigma(z) = \frac{e^{-z}}{(1 + e^{-z})^2} = g_\sigma(z) (1-g_\sigma(z)).
 $$
 
 A plot of $g_\sigma$ and $g'_\sigma$ looks like this:
-<figure>
-  <img src="/media/nn/sigmoid.svg" class="img-responsive" alt="Neural Network">
-  <figcaption><strong>Figure 1.</strong> The sigmoid activation function and its derivative.</figcaption>
-</figure>
+::figure[The sigmoid activation function and its derivative.]{src="/media/nn/sigmoid.svg" alt="Neural Network"}
 
 **ReLU**
 
@@ -106,10 +103,7 @@ g'_{\scriptscriptstyle \text{ReLU}}(z) = \begin{cases}
 $$
 
 A plot of $g_{\scriptscriptstyle \text{ReLU}}$ and $g'_{\scriptscriptstyle \text{ReLU}}$ looks like this:
-<figure>
-  <img src="/media/nn/relu.svg" class="img-responsive" alt="Neural Network">
-  <figcaption><strong>Figure 2.</strong> The ReLU activation function and its derivative.</figcaption>
-</figure>
+::figure[The ReLU activation function and its derivative.]{src="/media/nn/relu.svg" alt="Neural Network"}
 
 Let us now open our favourite code editor and look at an
 [implementation](/posts/neural-networks/implementation/).

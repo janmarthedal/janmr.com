@@ -20,10 +20,7 @@ The dataset is split into 60,000 training images and 10,000 test images.
 
 Some of the images in the dataset are shown in Figure 1.
 
-<figure>
-  <img src="/media/nn/mnist-digits.svg" class="img-responsive w40" alt="An excerpt of the MNIST digits with labels">
-  <figcaption><strong>Figure 1.</strong> An excerpt of the MNIST digits with labels.</figcaption>
-</figure>
+::figure[An excerpt of the MNIST digits with labels.]{src="/media/nn/mnist-digits.svg" alt="An excerpt of the MNIST digits with labels" .w40}
 
 The structure of the neural network used in this post is as follows:
 
@@ -52,10 +49,7 @@ total number of test digits.
 
 A plot of these quantities as a function of the number of iterations is shown in Figure 2
 
-<figure>
-  <img src="/media/nn/mnist-iterations.svg" class="img-responsive w40" alt="Error and accuracy as a function of the number of iterations">
-  <figcaption><strong>Figure 2.</strong> Error and accuracy as a function of the number of iterations.</figcaption>
-</figure>
+::figure[Error and accuracy as a function of the number of iterations.]{src="/media/nn/mnist-iterations.svg" alt="Error and accuracy as a function of the number of iterations" .w40}
 
 Note how the error decreases with each iteration, as expected
 (if this was not the case, the learning rate was probably too large).

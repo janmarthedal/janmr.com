@@ -77,10 +77,7 @@ Furthermore, the most useful sparse format depends on the specific operation(s) 
 Figure 1 below shows times spent on matrix-matrix multiplication, where the left-hand operand was a dense
 or sparse Laplace matrix and the right-hand operand was a dense matrix containing 100 columns of random values.
 
-<figure>
-  <img src="/media/wave-eqn/laplace-dense-sparse.svg" class="img-responsive" alt="Dense vs sparse laplace matrix-matrix multiplication for small n">
-  <figcaption><strong>Figure 1.</strong> Dense vs sparse matrix-matrix multiplication for small n.</figcaption>
-</figure>
+::figure[Dense vs sparse matrix-matrix multiplication for small n.]{src="/media/wave-eqn/laplace-dense-sparse.svg" alt="Dense vs sparse laplace matrix-matrix multiplication for small n"}
 
 The figure shows that dense matrix-matrix multiplication is faster than sparse matrix-matrix multiplication
 for small $n$.
@@ -91,7 +88,4 @@ Figure 2 compares the two sparse matrix representations for larger $n$.
 It is here clear that the CSR format is significantly faster than the diagonal storage format for matrix-matrix
 multiplication.
 
-<figure>
-  <img src="/media/wave-eqn/laplace-sparse-x2.svg" class="img-responsive" alt="Laplace matrix-matrix multiplication using two different sparse representations">
-  <figcaption><strong>Figure 2.</strong> Laplace matrix-matrix multiplication using two different sparse representations.</figcaption>
-</figure>
+::figure[Laplace matrix-matrix multiplication using two different sparse representations.]{src="/media/wave-eqn/laplace-sparse-x2.svg" alt="Laplace matrix-matrix multiplication using two different sparse representations"}

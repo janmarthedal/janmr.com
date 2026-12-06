@@ -20,10 +20,7 @@ Let the points be given as $(x_i, y_i)$ for $i=1, \ldots, n$, where $n \geq 2$
 is the number of points.
 We will furthermore require that the $x_i$ are not all equal.
 
-<figure>
-  <img src="/media/simple-linreg/points.svg" class="img-responsive" alt="A set of points in the plane">
-  <figcaption><strong>Figure 1.</strong> A set of points in the plane.</figcaption>
-</figure>
+::figure[A set of points in the plane.]{src="/media/simple-linreg/points.svg" alt="A set of points in the plane"}
 
 Again, we will look for a [least squares](https://en.wikipedia.org/wiki/Least_squares) definition of *best*.
 We seek a line $y = a x + b$ that minimizes the following error function:
@@ -108,7 +105,4 @@ $$
 Note how, by construction, the line always passes through the center of mass of the points
 $(\bar{x}, \bar{y})$.
 
-<figure>
-  <img src="/media/simple-linreg/line.svg" class="img-responsive" alt="The line that best fits a set of points">
-  <figcaption><strong>Figure 2.</strong> The line that best fits a set of points (the center of mass is shown in green).</figcaption>
-</figure>
+::figure[The line that best fits a set of points (the center of mass is shown in green).]{src="/media/simple-linreg/line.svg" alt="The line that best fits a set of points"}

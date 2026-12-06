@@ -17,6 +17,7 @@ import { PageType, type OpenGraph, type Page } from "./page";
 import { jsDateToISO } from "./date-to-iso";
 import { updatesHeatmap } from "./updates-heatmap";
 import { addPrismLean } from "./prism-lean";
+import { markdownFigure } from "./markdown-figure";
 
 const SOURCE_DIR = "content";
 const COPY_PATTERNS = [
@@ -134,7 +135,7 @@ env.addFilter("head", (array, n) => array.slice(0, n));
 env.addFilter("sourceLink", (path) => metadata.sourceBase + path);
 env.addFilter("updatesHeatmap", updatesHeatmap);
 
-const md = new MarkdownIt({ html: true, linkify: true }).use(markdownKaTeX).use(markdownPrism, {
+const md = new MarkdownIt({ html: true, linkify: true }).use(markdownKaTeX).use(markdownFigure).use(markdownPrism, {
     highlightInlineCode: false,
     plugins: [],
     init: addPrismLean,

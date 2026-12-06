@@ -21,10 +21,7 @@ This article shows why the strategy works, introducing the necessary game theory
 
 Nim is played by two players who take turns moving. The initial game position for Nim consists of a number of piles, each containing any number of sticks. A player moves by removing any positive number of sticks from a single pile, possibly emptying the pile. The first player to face an empty position, consisting of no sticks at all, loses. An example of a game of Nim, starting with three piles with 2, 3, and 4 sticks, can be seen in Figure 1.
 
-<figure>
-  <img title="Figure 1" src="/media/game234.svg" alt="Figure 1" class="img-responsive">
-  <figcaption><strong>Figure 1.</strong> A possible gameplay in Nim.</figcaption>
-</figure>
+::figure[A possible gameplay in Nim.]{src="/media/game234.svg" alt="Figure 1"}
 
 Nim is an important special case of impartial games.
 
@@ -46,10 +43,7 @@ In Nim, we represent a game consisting of a single pile of $n$ sticks by $\star 
 
 For instance, $\star 1 = \{\{\}\}$, $\star 2 = \{\{\},\{\{\}\}\}$, and $\star 3 = \{\{\},\{\{\}\},\{\{\},\{\{\}\}\}\}$. A graph representation of all possible game positions in a Nim game starting with the position $\star 4$ can be seen in Figure 2.
 
-<figure>
-  <img class="img-responsive" title="Figure 2" src="/media/graph4.svg" alt="Figure 2">
-  <figcaption><strong>Figure 2.</strong> Graph representation of the Nim game</figcaption>
-</figure>
+::figure[Graph representation of the Nim game]{src="/media/graph4.svg" alt="Figure 2"}
 
 We can also construct a new game by adding two games. Given two games $G$ and $H$ the notation $G + H$ means that a move can be chosen from either $G$ or $H$. If, e.g., a move is made in $G$ that leads to the game $g \in G$, the game for the added game becomes $g + H$. In general we have
 

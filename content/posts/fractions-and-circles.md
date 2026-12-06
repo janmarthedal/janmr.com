@@ -60,10 +60,7 @@ Note how this property implies that the fractions in any mediant sequence are or
 
 We now do the following in a [Cartesian coordinate system](https://en.wikipedia.org/wiki/Cartesian_coordinate_system): For each fraction $\frac{m}{n}$ in a given mediant sequence, draw a circle centered at $\left(\frac{m}{n}, \frac{1}{2 n^2}\right)$ with radius $\frac{1}{2 n^2}$. An example can be seen in Figure&nbsp;1.
 
-<figure>
-  <img src="/media/ford1.svg" class="img-responsive" alt="Ford circles 1">
-  <figcaption><strong>Figure 1</strong></figcaption>
-</figure>
+::figure[]{src="/media/ford1.svg" alt="Ford circles 1"}
 
 By construction, the x-axis is obviously a tangent to all such circles. Furthermore, two circles, corresponding to two fractions $\frac{m_1}{n_1}$ and $\frac{m_2}{n_2}$, touch at exactly one point if and only if $| n_1 m_2 - m_1 n_2 | = 1$. This is shown by an application of the [Pythagorean Theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem):
 
@@ -75,10 +72,7 @@ This is exactly the property that consequtive fractions in any mediant sequence 
 
 Zooming into the dashed region in Figure&nbsp;1 leads to Figure&nbsp;2.
 
-<figure>
-  <img src="/media/ford2.svg" class="img-responsive" alt="Ford circles 2">
-  <figcaption><strong>Figure 2</strong></figcaption>
-</figure>
+::figure[]{src="/media/ford2.svg" alt="Ford circles 2"}
 
 So given a mediant sequence, we can draw such circles for each fraction in the sequence, except for the final $\frac{1}{0}$ (which is just an auxillary element). The circles with diameter $1$ correspond to the seqeuence $\frac{0}{1}, \frac{1}{1}, \frac{2}{1}, \ldots$ and will all touch each other. See Figure&nbsp;1. Any circle with diameter less than $1$ will touch exactly two larger circles, namely the two from which it was created when considering their mediant sequence representatives. To be more specific, if we went from a mediant sequence
 
@@ -96,9 +90,6 @@ then the three circles corresponding to the fractions of this second subsequence
 
 Zooming in once again we get Figure&nbsp;3.
 
-<figure>
-  <img src="/media/ford3.svg" class="img-responsive" alt="Ford circles 3">
-  <figcaption><strong>Figure 3</strong></figcaption>
-</figure>
+::figure[]{src="/media/ford3.svg" alt="Ford circles 3"}
 
 Note the many [self-similarities](https://en.wikipedia.org/wiki/Self-similarity).

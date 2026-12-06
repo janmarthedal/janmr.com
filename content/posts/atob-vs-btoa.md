@@ -58,10 +58,7 @@ We see that $s'(x)>0$ for $0 < x < e$, $s'(e)=0$, and
 $s'(x)<0$ for $x > e$.
 See a plot of $x \mapsto s(x)$ in Figure&nbsp;1.
 
-<figure>
-  <img src="/media/lnx-over-x.svg" class="img-responsive" alt="Plot of s(x)=(ln x)/x">
-  <figcaption><strong>Figure 1.</strong> A plot of s(x) = (ln x)/x.</figcaption>
-</figure>
+::figure[A plot of s(x) = (ln x)/x.]{src="/media/lnx-over-x.svg" alt="Plot of s(x)=(ln x)/x"}
 
 From the information of the derivative of $s$, we have the following:
 

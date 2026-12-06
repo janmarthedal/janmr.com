@@ -24,10 +24,7 @@ We will furthermore require that not all $x_i$ are equal to zero or,
 equivalently, that $\sum_{i=1}^n x_i^2 > 0$
 (this is also the reason for the $n \geq 2$ restriction).
 
-<figure>
-  <img src="/media/simple-linreg/origin-points.svg" class="img-responsive" alt="A set of points in the plane with center of mass at the origin">
-  <figcaption><strong>Figure 1.</strong> A set of points in the plane with center of mass at the origin.</figcaption>
-</figure>
+::figure[A set of points in the plane with center of mass at the origin.]{src="/media/simple-linreg/origin-points.svg" alt="A set of points in the plane with center of mass at the origin"}
 
 We initially stated that we wanted to find the line that fits the points best.
 There are several ways to define what is meant by *best*, but here we want to find the line
@@ -77,7 +74,4 @@ $$
 
 Note how, when given mass-centered points, the best fitting line always passes through the origin.
 
-<figure>
-  <img src="/media/simple-linreg/origin-line.svg" class="img-responsive" alt="The line that best fits a set of points in the plane with center of mass at the origin">
-  <figcaption><strong>Figure 2.</strong> The line that best fits a set of points in the plane with center of mass at the origin.</figcaption>
-</figure>
+::figure[The line that best fits a set of points in the plane with center of mass at the origin.]{src="/media/simple-linreg/origin-line.svg" alt="The line that best fits a set of points in the plane with center of mass at the origin"}

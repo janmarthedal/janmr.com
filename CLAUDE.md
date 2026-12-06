@@ -53,6 +53,22 @@ janmr.com/
 posts — both filenames are excluded from the build by `IGNORE_PATTERNS` in
 `src/run.ts` and never produce output.
 
+## Figures in Markdown
+
+Posts write figures as a leaf directive, handled by `src/markdown-figure.ts`
+(generic directives syntax, one line):
+
+```markdown
+::figure[Caption with *inline* Markdown and $math$]{src="/media/x.svg" alt="…"}
+```
+
+A figure with a caption (the `[…]` part) is numbered "Figure N." in document
+order within the page; leave out `[…]` for an unnumbered figure. Other
+attributes: `href` (links the image), `.class` and `#id` (both on `<figure>`;
+`.w30`/`.w40` size the image). Equation numbers use KaTeX `\tag{n}` in display
+math. Figures with other content (iframes, web components, inline SVG) are
+still raw `<figure>` HTML.
+
 ## Link Checking
 
 `bun run make && bun run check-links` checks links in `_site` offline with

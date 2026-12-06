@@ -110,9 +110,6 @@ multiplications (sequence [A014701](https://oeis.org/A014701) at [OEIS](https://
 
 As mentioned above, this algorithm is not optimal, but it is not bad either. In fact, 15 is the smallest value of $n$ for which the binary algorithm does not use the minimal number of multiplications. Figure 1 below compares the number of multiplications needed by the binary algorithm to the minimal number possible.
 
-<figure>
-  <img src="/media/power.png" class="img-responsive" alt="Evaluation of powers">
-  <figcaption><strong>Figure 1.</strong> Number of multiplications used to evaluate the nth power.</figcaption>
-</figure>
+::figure[Number of multiplications used to evaluate the nth power.]{src="/media/power.png" alt="Evaluation of powers"}
 
 Note also that we have only talked about minimizing the number of multiplications. What if a different cost is associated with each multiplication? For instance, the basic multiple-precision multiplication algorithm described in an [earlier post](/posts/implementing-multiple-precision-arithmetic-part-1/) has a cost propertional to $m \times n$ if the factors have $m$ and $n$ digits, respectively. Using this cost model, the binary algorithm *is* actually optimal. This was shown by R. L. Graham, A. C.-C. Yao, and F.-F. Yao in *Addition chains with multiplicative cost*, Discrete Math., 23 (1978), 115-119 (article available [online](http://www.math.ucsd.edu/~ronspubs/#78)).

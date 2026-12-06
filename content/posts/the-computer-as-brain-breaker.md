@@ -25,10 +25,7 @@ To be more precise, after the codemaker has chosen a secret code, a game follows
    If the guess was not correct and 10 guesses has been used, the game is over with the codemaker as the winner.
    Otherwise, the game proceeds at step&nbsp;1.
 
-<figure>
-  <img src="/media/brainbreaker.jpg" class="img-responsive" alt="A brain breaker game in progress">
-  <figcaption><strong>Figure 1.</strong> A brain breaker game in progress.</figcaption>
-</figure>
+::figure[A brain breaker game in progress.]{src="/media/brainbreaker.jpg" alt="A brain breaker game in progress"}
 
 The number of possible codes is $5^4 = 625$.
 A variant of this game is also known as [Mastermind](https://en.wikipedia.org/wiki/Mastermind_(board_game)),

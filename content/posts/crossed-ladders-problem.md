@@ -14,28 +14,19 @@ mastodon: https://mathstodon.xyz/@janmr/115791781810441047
 I was recently reminded of the crossed ladders problem.
 The following simple figure should be adequate in defining the problem:
 
-<figure>
-  <img src="/media/crossed-ladders.svg" class="img-responsive" alt="The Crossed Ladders Problem">
-  <figcaption><strong>Figure 1.</strong> The crossed ladders problem</figcaption>
-</figure>
+::figure[The crossed ladders problem]{src="/media/crossed-ladders.svg" alt="The Crossed Ladders Problem"}
 
 If you haven't seen the problem before, I highly recommend trying to solve it before reading on.
 
 I had previously tried to solve it, but without success. This time I couldn't get it out of my mind. I had become a (self-inflicted) victim of *nerd sniping*.
 
-<figure>
-  <a href="https://xkcd.com/356/"><img class="img-responsive" title="xkcd: Nerd sniping" src="https://imgs.xkcd.com/comics/nerd_sniping.png" alt="Nerd sniping"></a>
-  <figcaption><strong>Figure 2.</strong> xkcd explains nerd sniping</figcaption>
-</figure>
+::figure[xkcd explains nerd sniping]{src="https://imgs.xkcd.com/comics/nerd_sniping.png" alt="Nerd sniping" href="https://xkcd.com/356/"}
 
 The thing is that it looks simple. But [it isn't](https://www.reddit.com/r/math/comments/fy6iu/35_years_on_and_i_still_cant_solve_it/). Below is my solution to the problem (using some [inspiration](https://en.wikipedia.org/wiki/Crossed_ladders_problem) for making it a bit more pretty).
 
 First, some variables must be introduced. Consider the following figures:
 
-<figure>
-  <img src="/media/crossed-ladders-vars.svg" class="img-responsive" alt="Variables for the Crossed Ladders Problem">
-  <figcaption><strong>Figure 3.</strong> Variables for the crossed ladders problem</figcaption>
-</figure>
+::figure[Variables for the crossed ladders problem]{src="/media/crossed-ladders-vars.svg" alt="Variables for the Crossed Ladders Problem"}
 
 So $a=|AF|$, $b=|BE|$, and $h=|CD|$ are given while the width $w=|AB|$ is the sought quantity. Furthermore, $p=|BF|$ and $q=|AE|$ are auxilliary variables.
 

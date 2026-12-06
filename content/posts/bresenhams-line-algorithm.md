@@ -51,13 +51,7 @@ quantities integral. The sign of $\nabla_k$ is thus crucial:
 Note how the magnitude of $\nabla_k$ also tells exactly how far from the true line the
 chosen grid point is. It is straightforward to show that $-2\Delta x < \nabla_k \leq 2\Delta x$ for $k = 1, 2, \ldots, \Delta x$.
 
-<figure>
-  <img src="/media/bresenham.svg" alt="">
-  <figcaption><strong>Figure 1.</strong> Given that the previous point is at (x<sub>k-1</sub>, y<sub>k-1</sub>),
-    the dashed lines indicate the two extreme cases for the line being approximated. &nabla;<sub>k</sub>
-    will be negative if the line goes through the red area and positive if it goes through the blue
-    area.</figcaption>
-</figure>
+::figure[Given that the previous point is at $(x_{k-1}, y_{k-1})$, the dashed lines indicate the two extreme cases for the line being approximated. $\nabla_k$ will be negative if the line goes through the red area and positive if it goes through the blue area.]{src="/media/bresenham.svg"}
 
 To determine the $\nabla_k$'s we start with the base case:
 
