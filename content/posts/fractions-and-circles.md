@@ -16,10 +16,8 @@ Fractions produced by mediants have some very interesting properties. We saw som
 
 Let us consider a way to construct fractions. We always start out with the sequence
 
-<div class="pull-right">(1)</div>
-
 $$
-\frac{0}{1}, \frac{1}{0}
+\frac{0}{1}, \frac{1}{0} \tag{1}
 $$
 
 and then repeatedly obtain a new sequence from an existing one. Given a sequence, we pick two consequtive fractions and insert their mediant between them. Recall that the mediant of $\frac{m_1}{n_1}$ and $\frac{m_2}{n_2}$ is $\frac{m_1+m_2}{n_1+n_2}$. We will call sequences created in this manner *mediant sequences*.

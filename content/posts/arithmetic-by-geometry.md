@@ -28,10 +28,8 @@ Let A be a point in the [Euclidean](https://en.wikipedia.org/wiki/Euclidean_geom
 
 We see that the triangles ABC and ADE are [similar](https://en.wikipedia.org/wiki/Similarity_(geometry)) and this implies that
 
-<div class="pull-right">(1)</div>
-
 $$
-\frac{|AD|}{|AB|} = \frac{|AE|}{|AC|}
+\frac{|AD|}{|AB|} = \frac{|AE|}{|AC|} \tag{1}
 $$
 
 If we now place point B such that $|AB|=1$, point C such that $|AC|=x$, point D such that $|AD|=y$, and point E such that BC and DE are parallel, we have

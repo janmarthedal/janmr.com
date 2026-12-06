@@ -48,10 +48,8 @@ $$
 
 This procedure is easily generalized and we have
 
-<div class="pull-right">(1)</div>
-
 $$
-d_p(n!) = \sum_{k=1}^\infty \left\lfloor \frac{n}{p^k} \right\rfloor = \sum_{k=1}^{\lfloor \log_p(n) \rfloor} \left\lfloor \frac{n}{p^k} \right\rfloor.
+d_p(n!) = \sum_{k=1}^\infty \left\lfloor \frac{n}{p^k} \right\rfloor = \sum_{k=1}^{\lfloor \log_p(n) \rfloor} \left\lfloor \frac{n}{p^k} \right\rfloor. \tag{1}
 $$
 
 This identity was found by the french mathematician [Adrien-Marie Legendre](https://en.wikipedia.org/wiki/Adrien-Marie_Legendre) and is also called [Legendre's formula](https://en.wikipedia.org/wiki/Legendre's_formula) (see also [Proofs From The Book](/refs/proofs-from-the-book), page 10).
@@ -64,10 +62,8 @@ $$
 
 Notice how the exponents do not increase as the prime numbers increase. This is true in general. Assume that $p$ and $q$ are both primes and $p < q$. Then $\log_p(n) \geq \log_q(n)$ and $n/p^k \geq n/q^k$ for all positive integers $k$. Using this in equation&nbsp;(1) we get
 
-<div class="pull-right">(2)</div>
-
 $$
-d_p(n!) \geq d_q(n!) \; \text{for primes $p$, $q$ with $p < q$}
+d_p(n!) \geq d_q(n!) \; \text{for primes $p$, $q$ with $p < q$} \tag{2}
 $$
 
 and thus

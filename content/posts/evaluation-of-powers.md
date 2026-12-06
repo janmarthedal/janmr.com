@@ -30,10 +30,8 @@ We see that $a(15)=5$, which shows that the addition chain 1,2,3,5,10,15 is inde
 
 Since the numbers in an addition chain grows the fastest by doubling the previous item, it is fairly easy to see that
 
-<div class="pull-right">(1)</div>
-
 $$
-a(n) \geq \lceil \log_2(n) \rceil \quad .
+a(n) \geq \lceil \log_2(n) \rceil \quad . \tag{1}
 $$
 
 (This, and other results related to the evaluation of powers and addition chains can be found in [The Art of Computer Programming, Volume 2](/refs/taocp2), Section 4.6.3.)

@@ -15,10 +15,8 @@ How do you calculate the point where two lines in the plane intersect? It is not
 
 We start out by not restricting ourselves to the plane, but any [vector space](https://en.wikipedia.org/wiki/Vector_space) with an [inner product](https://en.wikipedia.org/wiki/Inner_product) $\langle \cdot, \cdot \rangle$. Let two lines be represented as
 
-<div class="pull-right">(1)</div>
-
 $$
-\text{p} + s \text{v}, \quad s \in \mathbb{R}
+\text{p} + s \text{v}, \quad s \in \mathbb{R} \tag{1}
 $$
 
 and
@@ -36,18 +34,14 @@ where $\text{p}$, $\text{q}$, $\text{v}$, and $\text{w}$ are vectors. We assume 
 
 We look for values of $s$ and $t$ such that
 
-<div class="pull-right">(2)</div>
-
 $$
-\text{p} + s \text{v} = \text{q} + t \text{w}.
+\text{p} + s \text{v} = \text{q} + t \text{w}. \tag{2}
 $$
 
 Let $\hat{\text{w}} \neq 0$ be a vector perpendicular to $\text{w}$, $\langle \text{w}, \hat{\text{w}} \rangle = 0$. We get
 
-<div class="pull-right">(3)</div>
-
 $$
-s \langle \text{v}, \hat{\text{w}} \rangle = \langle \text{q} - \text{p}, \hat{\text{w}} \rangle
+s \langle \text{v}, \hat{\text{w}} \rangle = \langle \text{q} - \text{p}, \hat{\text{w}} \rangle \tag{3}
 $$
 
 Now if $\langle \text{v}, \hat{\text{w}} \rangle = 0$ there are two possibilities: If $\langle \text{q} - \text{p}, \hat{\text{w}} \rangle = 0$ there are infinitely many solutions, i.e., the lines overlap, but if $\langle \text{q} - \text{p}, \hat{\text{w}} \rangle \neq 0$ there are no solutions, i.e., the lines are parallel and do not intersect.
@@ -70,10 +64,8 @@ The derivation above is actually a little careless. If&nbsp;(2) is to hold for s
 
 Assume that&nbsp;(3) holds for some value of&nbsp;$s$,
 
-<div class="pull-right">(4)</div>
-
 $$
-\langle s \text{v} + \text{p} - \text{q}, \hat{\text{w}} \rangle = 0.
+\langle s \text{v} + \text{p} - \text{q}, \hat{\text{w}} \rangle = 0. \tag{4}
 $$
 
 What does this mean? It means that the vectors $s \text{v} + \text{p} - \text{q}$ and $\hat{\text{w}}$ are perpendicular to each other, and if we are in two dimensions/the plane we must have $s \text{v} + \text{p} - \text{q} = t \text{w}$ for some value of $t$. This is&nbsp;(2) and we are done.
