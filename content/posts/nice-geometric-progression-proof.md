@@ -20,9 +20,7 @@ $$
 
 for $0 < r < 1$. The goal is to find a [closed-form expression](https://en.wikipedia.org/wiki/Closed-form_expression) for $s_r$.
 
-<figure>
-  <img src="/media/geoprog.svg" alt="Visual proof of a geometric progression sum" class="img-responsive">
-</figure>
+::figure{src="/media/geoprog.svg" alt="Visual proof of a geometric progression sum"}
 
 Consider now the figure shown. Given that $|AB|=|AD|=1$ and $|DE|=r$, the rest of the figure can be constructed (the lines AC and BF are parallel and the rest of the lines, with the exception of BC, are perpendicular to AC). It is important to note that the four-sided figures ABED, DEHG, GHKJ, and so on, are all [similar](https://en.wikipedia.org/wiki/Similarity_(geometry)) to each other, and we see that the length $|AC|$ is exactly the quantity we are looking for.
 

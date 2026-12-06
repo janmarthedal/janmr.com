@@ -34,9 +34,7 @@ vectors that best approximates the target vector $\mathbf{y}$.
 As example data we use the following points $y_1, \ldots, y_{100}$ as
 target/output values:
 
-<figure>
-  <img src="/media/linreg/points.svg" class="w30">
-</figure>
+::figure{src="/media/linreg/points.svg" .w30}
 
 Note that in this plot, and all the following related to these particular data,
 the coordinate along the first axis for the $i$th point is $t_i$,
@@ -56,17 +54,13 @@ This is the most common form of linear regression and is often called
 By considering the feature vectors of $\mathbf{x}_i$ we see that we have
 a constant vector and a vector with the $t_i$-values as components:
 
-<figure>
-  <img src="/media/linreg/simple_linreg_feat.svg" class="w30">
-</figure>
+::figure{src="/media/linreg/simple_linreg_feat.svg" .w30}
 
 The solution to this optimization problem (a
 [closed-form formula](https://en.wikipedia.org/wiki/Proofs_involving_ordinary_least_squares#Derivation_of_simple_linear_regression_estimators)
 is available for this special case) can be visualized as follows:
 
-<figure>
-  <img src="/media/linreg/simple_linreg_fit.svg" class="w30">
-</figure>
+::figure{src="/media/linreg/simple_linreg_fit.svg" .w30}
 
 Not a particularly good fit, but it is the best we can do with a line.
 
@@ -75,15 +69,11 @@ Not a particularly good fit, but it is the best we can do with a line.
 A line is not a particularly flexible model, so let us try a cubic polynomium instead.
 We use $\mathbf{x}_i = (1, t_i, t_i^2, t_i^3)$ and get the following four feature vectors:
 
-<figure>
-  <img src="/media/linreg/cubic_feat.svg" class="w30">
-</figure>
+::figure{src="/media/linreg/cubic_feat.svg" .w30}
 
 The solution to the optimization problem now leads to a much better fit:
 
-<figure>
-  <img src="/media/linreg/cubic_fit.svg" class="w30">
-</figure>
+::figure{src="/media/linreg/cubic_fit.svg" .w30}
 
 #### Piecewise Linear Features
 
@@ -104,16 +94,12 @@ $\mathbf{x}_i = (p_1(t_i), p_2(t_i), p_3(t_i))$.
 
 The feature vectors now look like this:
 
-<figure>
-  <img src="/media/linreg/piecewise_feat.svg" class="w30">
-</figure>
+::figure{src="/media/linreg/piecewise_feat.svg" .w30}
 
 It is easy to see that any linear combination of these vectors will
 have a constant value for $2 < t < 6$, but that may be ok:
 
-<figure>
-  <img src="/media/linreg/piecewise_fit.svg" class="w30">
-</figure>
+::figure{src="/media/linreg/piecewise_fit.svg" .w30}
 
 #### Fitting an Ellipse
 
@@ -130,9 +116,7 @@ $$
 Now consider the following set of points $(u_i, v_i)$, $i=1,\ldots,100$,
 in the $(u,v)$-plane:
 
-<figure>
-  <img src="/media/linreg/ellipse_feat.svg" class="w30">
-</figure>
+::figure{src="/media/linreg/ellipse_feat.svg" .w30}
 
 Is it possible to find the coefficients $f_1, f_2$ such that
 $f_1 u_i^2 + f_2 v_i^2 = 1$ for all $i$?
@@ -150,9 +134,7 @@ of the "best" ellipse are given by $1/\sqrt{f_1}$ and $1/\sqrt{f_2}$.
 
 For the data points shown above we get the following ellipse:
 
-<figure>
-  <img src="/media/linreg/ellipse.svg" class="w30">
-</figure>
+::figure{src="/media/linreg/ellipse.svg" .w30}
 
 (All the computations and plots in this post can be found as a
 [Kaggle notebook](https://www.kaggle.com/janmarthedalrasmussen/linear-regression-examples).)

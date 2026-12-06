@@ -13,9 +13,7 @@ redirect: /blog/2016/01/tiling-with-l-trominos/
 ---
 An L-tromino is a figure in the plane made of three equal-sized squares connected in an L-shape:
 
-<figure>
-  <img src="/media/l-tromino.svg" alt="An L-tromino" class="img-responsive" style="width: 5em">
-</figure>
+::figure{src="/media/l-tromino.svg" alt="An L-tromino"}
 
 Consider now the following question: Given a $2^n \times 2^n$ square grid ($n \geq 0$) with exactly one cell occupied, is it possible to tile the remaining area using L-trominos?
 
@@ -23,9 +21,7 @@ The answer is yes and it is quite easy to see why. First, if it is a $1 \times 1
 
 For $n \geq 1$ we can divide the square into four sub-squares each of size $2^{n-1} \times 2^{n-1}$. The occupied cell must appear in exactly one of these sub-squares and we now place an L-tromino appropriately at the center such that one cell gets occupied in each of the other three sub-squares:
 
-<figure>
-  <img src="/media/l-tromino-proof.svg" alt="L-tromino induction proof" class="img-responsive" style="width: 20em">
-</figure>
+::figure{src="/media/l-tromino-proof.svg" alt="L-tromino induction proof"}
 
 Now each of the sub-squares have exactly one cell occupied and the theorem follows by induction.
 

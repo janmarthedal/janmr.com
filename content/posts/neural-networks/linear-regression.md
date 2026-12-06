@@ -20,9 +20,7 @@ a very simple neural network.
 Obviously, having only one input node ($n^0=1$) will be the simplest,
 but we will initially consider any number of input nodes $n^0 \geq 1$.
 
-<figure>
-  <img src="/media/nn/neural-network-linreg.svg" class="img-responsive" alt="Linear regression as a neural network">
-</figure>
+::figure{src="/media/nn/neural-network-linreg.svg" alt="Linear regression as a neural network"}
 
 With this structure and input to the network given by $x_1, x_2, \ldots, x_{n^0},$
 we can compute the output $z$ by

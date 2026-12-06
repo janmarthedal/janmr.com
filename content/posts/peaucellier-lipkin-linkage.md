@@ -35,9 +35,7 @@ The green rod is anchored at $C$, at distance $r$ from $O$, and has length $r$ a
 We start by considering the long rods and the rhombus by themselves.
 We will require that $s < L$, which makes the rhombus fit inside the two long rods.
 
-<figure class="framed">
-  <img src="/media/pl-linkage/arms-rhombus.svg" class="img-responsive" alt="The Peaucellier–Lipkin linkage without the green rod">
-</figure>
+::figure{src="/media/pl-linkage/arms-rhombus.svg" alt="The Peaucellier–Lipkin linkage without the green rod" .framed}
 
 The long rods join $O$ to the points $A$ and $B$,
 and the rhombus is $APBP'$.
@@ -76,9 +74,7 @@ Let $Q$ be the point on this circle opposite $O$, so that $C$ is halfway between
 and let $Q'$ be the inverse of $Q$.
 Now let $P$ be anywhere else on the circle, off the $OQ$ line.
 
-<figure class="framed">
-  <img src="/media/pl-linkage/two-positions.svg" class="img-responsive" alt="Two positions of the Peaucellier–Lipkin linkage, with P on a circle through O">
-</figure>
+::figure{src="/media/pl-linkage/two-positions.svg" alt="Two positions of the Peaucellier–Lipkin linkage, with P on a circle through O" .framed}
 
 We have
 $\lvert OQ \rvert \lvert OQ' \rvert = \lvert OP \rvert \lvert OP' \rvert = L^2 - s^2$

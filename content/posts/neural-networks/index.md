@@ -37,9 +37,7 @@ If you are into online courses then I highly recommend
 [Neural Networks and Deep Learning](https://www.coursera.org/learn/neural-networks-deep-learning),
 which also inspired some the approaches in this blog series.
 
-<figure>
-  <img src="/media/nn/neural-network.svg" class="img-responsive w30" alt="Neural Network">
-</figure>
+::figure{src="/media/nn/neural-network.svg" alt="Neural Network" .w30}
 
 Each post will be centered around a specific topic:
 

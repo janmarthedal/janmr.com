@@ -101,6 +101,4 @@ A full implementation
 The code includes a small example of training a network (single input unit, a 20-unit hidden layer with
 a sigmoid activation function and a single output unit) to fit a part of a sine wave:
 
-<figure>
-  <img src="/media/nn/neural-network-sin-test.svg" class="img-responsive" alt="Neural Network">
-</figure>
+::figure{src="/media/nn/neural-network-sin-test.svg" alt="Neural Network"}

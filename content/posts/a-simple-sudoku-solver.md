@@ -24,9 +24,7 @@ square, following the rules above.
 
 A puzzle could look like this:
 
-<figure>
-  <img src="/media/sudoku-med-setup.svg" class="w30" alt="A Sudoku setup">
-</figure>
+::figure{src="/media/sudoku-med-setup.svg" alt="A Sudoku setup" .w30}
 
 This post will describe a simple way to computationally find all solutions of a
 Sudoku puzzle.
@@ -44,9 +42,7 @@ which leads to the following algorithm:
 The legal digits for each empty cell in the grid (step 1) would look like this for
 the example grid above:
 
-<figure>
-  <img src="/media/sudoku-med-cand.svg" class="w30" alt="Candidates for each free cell">
-</figure>
+::figure{src="/media/sudoku-med-cand.svg" alt="Candidates for each free cell" .w30}
 
 We could maintain a set of legal digits for each empty cell and updating these sets
 in step 4a would be easy.
