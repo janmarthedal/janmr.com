@@ -168,6 +168,6 @@ export const markdownDirectives = (md: MarkdownItInstance) => {
 
     md.renderer.rules.book_cover = (tokens, idx) => {
         const { href, src, alt } = tokens[idx].meta as Record<string, string>;
-        return `<div class="pull-right"><a href="${escape(href)}"><img src="${escape(src)}" alt="${escape(alt)}"></a></div>\n`;
+        return `<div class="book-cover"><a href="${escape(href)}"><img src="${escape(src)}" alt="${escape(alt)}"></a></div>\n`;
     };
 };
