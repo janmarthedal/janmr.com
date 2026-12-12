@@ -3,10 +3,13 @@ title: Linear Regression Basics
 date: 2023-05-04T12:00Z
 tags:
   - machinelearning
+  - linearalgebra
+  - optimization
 og:
   description: >-
     The basics of linear regression, a common method for modelling the relationship
     between inputs and outputs.
+mastodon: https://mathstodon.xyz/@janmr/117773574720740018
 redirect: /blog/2023/05/linear-regression-basics/
 ---
 Linear regression is a common and powerful method for modelling the relationship
