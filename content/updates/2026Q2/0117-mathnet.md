@@ -8,6 +8,6 @@ tags:
   - problem
   - collection
 ---
-MathNet — a high-quality, large-scale, multimodal, and multilingual dataset of Olympiad-level math problems spanning 47 countries, 17 languages, and two decades https://mathnet.csail.mit.edu #math #problem #collection
+MathNet — a high-quality, large-scale, multimodal, and multilingual dataset of Olympiad-level math problems spanning 47 countries, 17 languages, and two decades https://mathnet.csail.mit.edu
 
 ![](https://mathnet.mit.edu/assests/mathnet_banner_light_extended.png)

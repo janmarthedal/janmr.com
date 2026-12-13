@@ -8,6 +8,6 @@ tags:
   - chess
   - programming
 ---
-Small chess programs https://nanochess.org/chess.html #chess #programming
+Small chess programs https://nanochess.org/chess.html
 
 ![](https://nanochess.org/img/atomchess_cga.png)

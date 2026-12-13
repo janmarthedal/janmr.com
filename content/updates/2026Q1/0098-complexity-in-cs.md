@@ -5,11 +5,11 @@ crossPosting:
   mastodon: https://mathstodon.xyz/@janmr/116081842986108543
   x: https://x.com/janmarthedal/status/2023472913882771729
 tags:
-  - ComputerScience
+  - computerscience
   - complexity
   - online
   - book
 ---
-Complexity in Computer Science, a book on the fundamental capabilities and limitations of efficient computation https://complexityincs.com #ComputerScience #complexity #online #book
+Complexity in Computer Science, a book on the fundamental capabilities and limitations of efficient computation https://complexityincs.com
 
 ![](/media/updates/0098.png)

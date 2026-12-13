@@ -7,7 +7,8 @@ crossPosting:
 tags:
   - paper
   - llm
+  - onthisday
 ---
-Attention Is All You Need was published in June 2017 — the paper introduced the Transformer architecture, which laid the foundation for modern large language models https://arxiv.org/abs/1706.03762 #paper #llm
+Attention Is All You Need was published in June 2017 — the paper introduced the Transformer architecture, which laid the foundation for modern large language models https://arxiv.org/abs/1706.03762
 
 ![](/media/updates/0132.png)

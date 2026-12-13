@@ -8,6 +8,6 @@ tags:
   - linux
   - security
 ---
-The XZ Utils backdoor, had it made it into stable versions of major Linux distributions, would have enabled an attacker to silently gain access to any affected system https://www.redhat.com/en/blog/understanding-red-hats-response-xz-security-incident https://www.openwall.com/lists/oss-security/2024/03/29/4 https://www.youtube.com/watch?v=aoag03mSuXQ #linux #security
+The XZ Utils backdoor, had it made it into stable versions of major Linux distributions, would have enabled an attacker to silently gain access to any affected system https://www.redhat.com/en/blog/understanding-red-hats-response-xz-security-incident https://www.openwall.com/lists/oss-security/2024/03/29/4 https://www.youtube.com/watch?v=aoag03mSuXQ
 
 ![](/media/updates/0107.png)

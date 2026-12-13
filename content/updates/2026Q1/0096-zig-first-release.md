@@ -8,8 +8,8 @@ tags:
   - zig
   - programming
   - language
-  - OnThisDay
+  - onthisday
 ---
-Zig was introduced on this day 10 years ago https://andrewkelley.me/post/intro-to-zig.html #zig #programming #language #OnThisDay
+Zig was introduced on this day 10 years ago https://andrewkelley.me/post/intro-to-zig.html
 
 ![](/media/updates/0096.png)

@@ -8,6 +8,6 @@ tags:
   - python
   - programming
   - language
-  - OnThisDay
+  - onthisday
 ---
 The first release of Python was in February 1991, "Python can be used instead of shell, Awk or Perl scripts, to write prototypes of real applications, or as an extension language of large systems, you name it" https://raw.githubusercontent.com/python/cpython/master/Misc/HISTORY https://www.tuhs.org/Usenet/alt.sources/1991-February/001749.html

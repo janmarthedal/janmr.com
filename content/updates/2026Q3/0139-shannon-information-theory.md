@@ -8,6 +8,7 @@ tags:
   - math
   - paper
   - informationtheory
+  - onthisday
 ---
 A Mathematical Theory of Communication by C. E. Shannon (1948) — the foundational paper that established information theory https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf
 

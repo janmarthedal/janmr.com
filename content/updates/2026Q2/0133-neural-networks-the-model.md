@@ -8,6 +8,6 @@ tags:
   - neuralnetworks
   - machinelearning
 ---
-Introduction to Neural Networks, part 2: The Model https://janmr.com/posts/neural-networks/model/ #neuralnetworks #machinelearning
+Introduction to Neural Networks, part 2: The Model https://janmr.com/posts/neural-networks/model/
 
 ![](/media/og/neural-network-model.png)
