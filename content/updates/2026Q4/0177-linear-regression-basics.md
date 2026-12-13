@@ -9,4 +9,4 @@ tags:
   - numericalanalysis
   - optimization
 ---
-Linear Regression Basics https://janmr.com/posts/linear-regression-basics/ #linearalgebra #numericalanalysis #optimization
+Linear Regression Basics https://janmr.com/posts/linear-regression-basics/
