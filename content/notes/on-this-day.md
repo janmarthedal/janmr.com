@@ -112,7 +112,8 @@ layout: page
   JavaScript is first released.
   https://web.archive.org/web/20070916144913/https://wp.netscape.com/newsref/pr/newsrelease67.html
 - *1987-12-18* [GCal].
-  Perl 1.0 was released?
+  Perl 1.0 was released
+  https://history.perl.org/PerlTimeline.html
 
 ## To research
 - Linux
