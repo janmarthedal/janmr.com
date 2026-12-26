@@ -5,10 +5,12 @@ update: 2026-09-30T07:30Z
 tags:
   - mathematics
   - programming
+  - numericalanalysis
 og:
   description: >-
     When using floating-point numbers then exact, bit-for-bit, equality is almost
-    never what you want.
+    never what you want
+mastodon: https://mathstodon.xyz/@janmr/117853236286421539
 redirect: /blog/2023/12/equality-of-numbers/
 ---
 When using floating-point numbers then exact, bit-for-bit, equality is almost never what you want.
